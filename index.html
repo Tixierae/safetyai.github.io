@@ -12,6 +12,54 @@
     <meta property="og:image" content="assets/img/logo.png"/>
 
     <link rel="stylesheet" href="style.css">
+    <style>
+        /* Keep release styles with the announcement when the shared stylesheet is cached. */
+        .release-banner {
+            background: var(--accent-bg);
+            border-bottom: 2px solid var(--primary-color);
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        .release-banner .container,
+        .release-banner ul {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .release-banner .container { gap: 6px 24px; }
+        .release-banner ul { gap: 4px 12px; }
+
+        .release-banner p {
+            color: var(--text-color);
+            font-size: 1rem;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+
+        .release-banner a {
+            display: inline-block;
+            padding: 6px 4px;
+            color: var(--primary-color);
+            font-size: 0.9375rem;
+            font-weight: 600;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .release-banner li:first-child a {
+            background: var(--primary-color);
+            color: var(--bg-color);
+            border-radius: 99px;
+            padding: 6px 16px;
+            text-decoration: none;
+        }
+
+        .release-banner a:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 2px; }
+        #demo-request { scroll-margin-top: var(--header-height); }
+    </style>
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

@@ -115,33 +115,6 @@ header {
 
 .menu-btn { display: none; font-size: 1.5rem; cursor: pointer; color: var(--text-color); }
 
-.release-banner {
-    padding: 12px 0;
-    background-color: var(--accent-bg);
-    border-bottom: 1px solid var(--border-color);
-    text-align: center;
-}
-
-.release-banner p {
-    color: var(--text-color);
-    font-size: 1rem;
-    font-weight: 600;
-}
-
-.release-banner li {
-    display: inline-block;
-}
-
-.release-banner a {
-    display: inline-block;
-    padding: 6px 10px;
-    color: var(--primary-color);
-    font-weight: 600;
-    text-decoration: underline;
-}
-
-#demo-request { scroll-margin-top: var(--header-height); }
-
 /* --- SECTIONS --- */
 section {
     padding: 100px 0;
