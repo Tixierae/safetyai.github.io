@@ -41,13 +41,16 @@
         }
 
         .release-banner a {
-            display: inline-block;
-            padding: 6px 4px;
             color: var(--primary-color);
-            font-size: 0.9375rem;
-            font-weight: 600;
             text-decoration: underline;
             text-underline-offset: 3px;
+        }
+
+        .release-banner li a {
+            display: inline-block;
+            padding: 6px 4px;
+            font-size: 0.9375rem;
+            font-weight: 600;
         }
 
         .release-banner-close {
@@ -170,8 +173,8 @@
     <aside class="release-banner">
         <div class="container">
             <p>
-                <span class="en-text">The new version of ChatSafetyAI is available. Try it now.</span>
-                <span class="fr-text">La nouvelle version de ChatSafetyAI est disponible. Essayez-la dès maintenant.</span>
+                <span class="en-text">The <a href="updates/index.html">new version</a> of ChatSafetyAI is available. Try it now.</span>
+                <span class="fr-text">La <a href="updates/index.html">nouvelle version</a> de ChatSafetyAI est disponible. Essayez-la dès maintenant.</span>
             </p>
             <ul>
                 <li><a href="https://safetyapp.shinyapps.io/chatsafetyai/" target="_blank" rel="noopener">
