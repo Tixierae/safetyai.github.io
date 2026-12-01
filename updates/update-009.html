@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Generation, Multi-Tool Calls &amp; Document Template Reuse - SafetyAI</title>
+
+    <!-- Analytics -->
+    <script data-goatcounter="https://safetyai.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
+    <!-- Meta -->
+    <meta name="description" content="See how ChatSafetyAI generates images, reuses document templates, combines tools in one request, and brings your files into new conversations.">
+    <meta property="og:image" content="https://img.mailinblue.com/10033745/images/content_library/original/6b0f0c724fdc37f1ca7cdeec.png"/>
+
+    <!-- Styles & Fonts -->
+    <link rel="stylesheet" href="../style.css">
+    <link rel="icon" type="image/png" href="../favicon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .article-content h2 { margin: 40px 0 20px; }
+        .article-content p { margin-bottom: 20px; }
+        .article-content a { color: var(--primary-color); text-decoration: underline; }
+        .release-image {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin: 0 auto 30px;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            box-shadow: var(--shadow-sm);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="../index.html#home" class="logo">
+                <img src="../assets/img/logo.png" alt="SafetyAI" class="logo-light">
+                <img src="../assets/img/logo-light.png" alt="SafetyAI" class="logo-dark">
+            </a>
+
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li>
+                        <a href="../index.html#home">
+                            <span class="en-text">Home</span>
+                            <span class="fr-text">Accueil</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="index.html" style="color:var(--primary-color);">
+                            <span class="en-text">Updates</span>
+                            <span class="fr-text">Actualités</span>
+                        </a>
+                    </li>
+                    <li><a href="../index.html#chat">ChatSafetyAI</a></li>
+                    <li>
+                        <a href="../index.html#dashboard">
+                            <span class="en-text">Dashboard</span>
+                            <span class="fr-text">Tableau de bord</span>
+                        </a>
+                    </li>
+                    <li><a href="../index.html#assistant">Assistant</a></li>
+                    <li>
+                        <a href="../index.html#team">
+                            <span class="en-text">Team</span>
+                            <span class="fr-text">Équipe</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="../index.html#council">
+                            <span class="en-text">Council</span>
+                            <span class="fr-text">Conseil</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="../index.html#pricing">
+                            <span class="en-text">Pricing</span>
+                            <span class="fr-text">Tarifs</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="nav-utils">
+                <div class="lang-switch" id="langToggle">EN | FR</div>
+
+                <div class="theme-toggle" id="themeToggle" title="Toggle Theme">
+                    <svg id="sun-icon" style="display:none" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <svg id="moon-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </div>
+
+                <div class="menu-btn" id="menuBtn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section>
+        <div class="container" style="max-width: 740px;">
+
+            <!-- Breadcrumb -->
+            <div style="margin-bottom: 30px;">
+                <a href="index.html" style="text-decoration: none; font-weight: 500; font-size: 0.9rem;">
+                    <span class="en-text">&larr; Back to Updates</span>
+                    <span class="fr-text">&larr; Retour aux actualités</span>
+                </a>
+            </div>
+
+            <!-- Date -->
+            <div style="font-size: 0.85rem; font-weight: 600; color: var(--primary-color); margin-bottom: 15px;">
+                <span class="en-text">NOVEMBER 30, 2026</span>
+                <span class="fr-text">30 NOVEMBRE 2026</span>
+            </div>
+
+            <!-- Author -->
+            <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: -10px; margin-bottom: 30px; font-weight: 500;">
+                <span class="en-text">By Antoine Tixier</span>
+                <span class="fr-text">Par Antoine Tixier</span>
+            </div>
+
+            <!-- Title -->
+            <h1 style="margin-bottom: 30px; line-height: 1.3;">
+                <span class="en-text">Image Generation, Multi-Tool Calls &amp; Document Template Reuse</span>
+                <span class="fr-text">Génération d’images, appels multi-outils et réutilisation de modèles de documents</span>
+            </h1>
+
+            <!-- ARTICLE CONTENT START -->
+            <div class="article-content" style="line-height: 1.7; font-size: 1.05rem;">
+                <p>
+                    <span class="en-text">Meet the new ChatSafetyAI! It’s faster, stronger, and more versatile.</span>
+                    <span class="fr-text" lang="fr">Découvrez la nouvelle version de ChatSafetyAI, plus rapide, plus performante et plus polyvalente.</span>
+                </p>
+
+                <h2>
+                    <span class="en-text">🪄 Generate Visuals</span>
+                    <span class="fr-text" lang="fr">🪄 Générer des visuels</span>
+                </h2>
+
+                <p>
+                    <span class="en-text">You can now create photos, blueprints, diagrams, illustrations, and more!</span>
+                    <span class="fr-text" lang="fr">Vous pouvez désormais créer des photos, des plans, des schémas et des illustrations.</span>
+                </p>
+
+                <img class="release-image" src="https://img.mailinblue.com/10033745/images/content_library/original/6b0f0c724fdc37f1ca7cdeec.png" width="578" alt="Examples of visuals generated by ChatSafetyAI" loading="lazy">
+
+                <h2>
+                    <span class="en-text">🤩 Reuse Your Document Styles and Templates</span>
+                    <span class="fr-text" lang="fr">🤩 Réutiliser vos styles et modèles de documents</span>
+                </h2>
+
+                <p>
+                    <span class="en-text">ChatSafetyAI now produces better-looking PDFs, PowerPoint presentations, and Excel workbooks. Describe the style you want or provide a reference file. ChatSafetyAI can reuse its branding, format, and layout, even from a scanned page. You can now have it fill out your company’s forms.</span>
+                    <span class="fr-text" lang="fr">ChatSafetyAI améliore la présentation des PDF, des diaporamas PowerPoint et des classeurs Excel. Décrivez le style souhaité ou fournissez un document de référence. ChatSafetyAI peut en reprendre la charte graphique, le format et la mise en page, même à partir d’une page numérisée. Vous pouvez ainsi lui faire remplir les formulaires de votre entreprise.</span>
+                </p>
+
+                <img class="release-image" src="https://img.mailinblue.com/10033745/images/content_library/original/6b0f12ecb19a96f75ff9da18.png" width="578" alt="Example of a document generated using a reference template" loading="lazy">
+
+                <h2>
+                    <span class="en-text">🗂️ Reuse Files Across Chats</span>
+                    <span class="fr-text" lang="fr">🗂️ Réutiliser des fichiers d’une conversation à l’autre</span>
+                </h2>
+
+                <p>
+                    <span class="en-text">In the new Library tab, you can view, sort, filter, search, and download files you’ve uploaded or generated. Select a file to start a new conversation with it.</span>
+                    <span class="fr-text" lang="fr">Le nouvel onglet Library vous permet de consulter, trier, filtrer, rechercher et télécharger les fichiers que vous avez importés ou générés. Sélectionnez un fichier pour l’utiliser dans une nouvelle conversation.</span>
+                </p>
+
+                <img class="release-image" src="https://img.mailinblue.com/10033745/images/content_library/original/6b0f0d2f4ceb587bd0c07cb4.jpeg" width="580" alt="ChatSafetyAI file library" loading="lazy">
+
+                <h2>
+                    <span class="en-text">📱 Now Optimized for Smartphones</span>
+                    <span class="fr-text" lang="fr">📱 Une interface adaptée aux smartphones</span>
+                </h2>
+
+                <p>
+                    <span class="en-text">You can install ChatSafetyAI from your mobile browser and launch it from your home screen. It opens in its own window, giving you more room for your chat. The interface also fits narrow phone screens.</span>
+                    <span class="fr-text" lang="fr">Vous pouvez installer ChatSafetyAI depuis le navigateur de votre téléphone, puis le lancer depuis l’écran d’accueil. L’application s’ouvre dans sa propre fenêtre, ce qui laisse plus de place à la conversation. L’interface s’adapte aussi aux écrans étroits.</span>
+                </p>
+
+                <img class="release-image" src="https://img.mailinblue.com/10033745/images/content_library/original/6b0f18d9b19a96f75ff9db8b.png" width="336" alt="ChatSafetyAI on a smartphone" loading="lazy">
+
+                <h2>
+                    <span class="en-text">⚙️ Combine Tools in One Request</span>
+                    <span class="fr-text" lang="fr">⚙️ Combiner plusieurs outils en une demande</span>
+                </h2>
+
+                <p>
+                    <span class="en-text">ChatSafetyAI can now call multiple tools in one request. For example, ask it to generate a photo, annotate it, and turn it into a poster, all in one message.</span>
+                    <span class="fr-text" lang="fr">ChatSafetyAI peut désormais utiliser plusieurs outils pour répondre à une même demande. Par exemple, demandez-lui de générer une photo, de l’annoter et d’en faire une affiche, le tout en un seul message.</span>
+                </p>
+
+                <img class="release-image" src="https://img.mailinblue.com/10033745/images/content_library/original/6b07299e6350b236db4cc523.png" width="580" alt="Example of a request that combines several ChatSafetyAI tools" loading="lazy">
+
+                <h2>
+                    <span class="en-text">🧠 Smart Database Calls</span>
+                    <span class="fr-text" lang="fr">🧠 Consulter les bases de données au besoin</span>
+                </h2>
+
+                <p>
+                    <span class="en-text">Your selection determines which databases ChatSafetyAI is allowed to search. ChatSafetyAI decides whether it needs to search them to answer a particular message. You can change your selection between messages or leave it as is.</span>
+                    <span class="fr-text" lang="fr">Votre sélection détermine quelles bases de données ChatSafetyAI est autorisé à interroger. ChatSafetyAI décide pour chaque message s’il a besoin de les consulter pour répondre. Vous pouvez modifier votre sélection entre deux messages ou la conserver.</span>
+                </p>
+
+                <img class="release-image" src="https://img.mailinblue.com/10033745/images/content_library/original/6b0731a36350b236db4cc70e.png" width="580" alt="Database selection for a ChatSafetyAI conversation" loading="lazy">
+
+                <h2>
+                    <span class="en-text">⚡ Now Using GPT-6.2 Astra &amp; Sol</span>
+                    <span class="fr-text" lang="fr">⚡ Place à GPT-6.2 Astra et Sol</span>
+                </h2>
+
+                <p>
+                    <span class="en-text">ChatSafetyAI now uses GPT-6.2 Astra and Sol, making it faster and smarter. Astra is particularly good at recognizing objects in images, which helps ChatSafetyAI annotate them more accurately.</span>
+                    <span class="fr-text" lang="fr">ChatSafetyAI s’appuie désormais sur GPT-6.2 Astra et Sol, ce qui le rend plus rapide et plus intelligent. Astra est particulièrement performant pour reconnaître les objets dans les images, ce qui permet à ChatSafetyAI de les annoter avec plus de précision.</span>
+                </p>
+
+                <img class="release-image" src="https://img.mailinblue.com/10033745/images/content_library/original/6b072d38278eaa545471cc12.jpeg" width="580" alt="Example of object detection and image annotation with GPT-6.2 Astra" loading="lazy">
+
+                <h2>
+                    <span class="en-text">How to Access ChatSafetyAI</span>
+                    <span class="fr-text" lang="fr">Accéder à ChatSafetyAI</span>
+                </h2>
+
+                <p>
+                    <span class="en-text">Open the <a href="https://safetyapp.shinyapps.io/chatsafetyai_demo/">demo app</a> or the <a href="https://safetyapp.shinyapps.io/chatsafetyai/">production app</a>. If you’ve forgotten your password, use the reset link on the login page. New to ChatSafetyAI? <a href="../index.html#demo-request">Request demo access.</a></span>
+                    <span class="fr-text" lang="fr">Ouvrez <a href="https://safetyapp.shinyapps.io/chatsafetyai_demo/">l’application de démo</a> ou <a href="https://safetyapp.shinyapps.io/chatsafetyai/">l’application de production</a>. Si vous avez oublié votre mot de passe, utilisez le lien de réinitialisation sur la page de connexion. Pour découvrir ChatSafetyAI, <a href="../index.html#demo-request">demandez un accès à la démo</a>.</span>
+                </p>
+
+                <h2>
+                    <span class="en-text">🌱 Investors and Partners</span>
+                    <span class="fr-text" lang="fr">🌱 Investisseurs et partenaires</span>
+                </h2>
+
+                <p>
+                    <span class="en-text">We’re looking to grow our team to speed up research, development, and outreach. <a href="mailto:info@safetyai.io">Get in touch</a> if you’d like to collaborate.</span>
+                    <span class="fr-text" lang="fr">Nous souhaitons agrandir notre équipe pour accélérer la recherche et le développement et faire connaître nos travaux. Si vous souhaitez collaborer, <a href="mailto:info@safetyai.io">écrivez-nous</a>.</span>
+                </p>
+
+                <hr style="margin: 50px 0 30px; border: 0; border-top: 1px dashed var(--border-color);">
+
+                <h2>
+                    <span class="en-text">What’s Next?</span>
+                    <span class="fr-text" lang="fr">Et ensuite ?</span>
+                </h2>
+
+                <p>
+                    <span class="en-text">On our roadmap are a richer usage dashboard, new models for predicting injury characteristics, tools for indexing and querying spreadsheets, and custom databases shared across a project. <a href="https://docs.google.com/forms/d/e/1FAIpQLScDMi2FB6iDH7INWoJanXD9oIxqencVXOWtW1gb4uqSSaaucA/viewform">Send us your suggestions.</a></span>
+                    <span class="fr-text" lang="fr">Au programme figurent un tableau de bord d’utilisation plus complet, une nouvelle génération de modèles pour prédire les caractéristiques des blessures, l’indexation et l’interrogation de feuilles de calcul, ainsi que des bases de données personnalisées partagées à l’échelle d’un projet. <a href="https://docs.google.com/forms/d/e/1FAIpQLScDMi2FB6iDH7INWoJanXD9oIxqencVXOWtW1gb4uqSSaaucA/viewform">Envoyez-nous vos suggestions.</a></span>
+                </p>
+
+                <!-- SIGN OFF -->
+                <hr style="margin: 40px 0; border: 0; border-top: 1px solid var(--border-color);">
+
+                <h3 style="margin-bottom: 30px; text-align: center;">
+                    <span class="en-text">Thanks, and more soon!</span>
+                    <span class="fr-text">Merci, et à très vite !</span>
+                </h3>
+
+                <div style="display: flex; justify-content: center; gap: 40px; margin-bottom: 30px; flex-wrap: wrap;">
+                    <div style="text-align: center;">
+                        <img src="https://img.mailinblue.com/10033745/images/content_library/original/69fb6d6a62223978c824b165.jpeg" alt="Antoine Tixier" style="width: 80px; height: 80px; border-radius: 50%; object-fit: cover; margin-bottom: 10px;">
+                        <div style="font-weight: 600; font-size: 0.95rem;"><a href="https://www.linkedin.com/in/antoine-tixier-safetyai">Antoine Tixier</a></div>
+                        <div style="font-size: 0.85rem; opacity: 0.8;"><span class="en-text">SafetyAI co-founder and creator of ChatSafetyAI</span><span class="fr-text" lang="fr">Cofondateur de SafetyAI et créateur de ChatSafetyAI</span></div>
+                    </div>
+                    <div style="text-align: center;">
+                        <img src="https://img.mailinblue.com/10033745/images/content_library/original/69fb6cc362223978c824b131.jpeg" alt="Matt Hallowell" style="width: 80px; height: 80px; border-radius: 50%; object-fit: cover; margin-bottom: 10px;">
+                        <div style="font-weight: 600; font-size: 0.95rem;"><a href="https://www.linkedin.com/in/matthew-hallowell-2857a17">Matt Hallowell</a></div>
+                        <div style="font-size: 0.85rem; opacity: 0.8;"><span class="en-text">SafetyAI co-founder and strategic advisor</span><span class="fr-text" lang="fr">Cofondateur de SafetyAI et conseiller stratégique</span></div>
+                    </div>
+                </div>
+
+            </div>
+            <!-- ARTICLE CONTENT END -->
+
+            <div style="margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--border-color);">
+                <a href="index.html" class="btn-primary">
+                    <span class="en-text">View all updates</span>
+                    <span class="fr-text">Voir toutes les actualités</span>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="../index.html#home" class="logo" style="margin-bottom: 20px; display: inline-block;">
+                        <img src="../assets/img/logo.png" alt="SafetyAI" class="logo-light" style="height: 32px;">
+                        <img src="../assets/img/logo-light.png" alt="SafetyAI" class="logo-dark" style="height: 32px;">
+                    </a>
+                    <p style="margin-bottom: 25px;">
+                        <span class="en-text">SafetyAI: State of the Art AI for Field-Based Occupational Safety.</span>
+                        <span class="fr-text">SafetyAI : L'IA de Pointe pour la Sécurité au Travail sur le terrain.</span>
+                    </p>
+                    <div class="social-row">
+                        <a href="https://www.youtube.com/@SafetyAI-Inc" target="_blank" aria-label="YouTube">
+                            <svg class="social-icon" viewBox="0 0 18 14">
+                                <path d="M17.5058 2.07119C17.3068 1.2488 16.7099 0.609173 15.9423 0.395963C14.5778 7.26191e-08 9.0627 0 9.0627 0C9.0627 0 3.54766 7.26191e-08 2.18311 0.395963C1.41555 0.609173 0.818561 1.2488 0.619565 2.07119C0.25 3.56366 0.25 6.60953 0.25 6.60953C0.25 6.60953 0.25 9.68585 0.619565 11.1479C0.818561 11.9703 1.41555 12.6099 2.18311 12.8231C3.54766 13.2191 9.0627 13.2191 9.0627 13.2191 14.5778 13.2191 15.9423 12.8231C16.7099 12.6099 17.3068 11.9703 17.5058 11.1479C17.8754 9.68585 17.8754 6.60953 17.8754 6.60953C17.8754 6.60953 17.8754 3.56366 17.5058 2.07119ZM7.30016 9.44218V3.77687L11.8771 6.60953L7.30016 9.44218Z"></path>
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/company/safetyai-io" target="_blank" aria-label="LinkedIn">
+                            <svg class="social-icon" viewBox="0 0 17 16">
+                                <path d="M15.2196 0H1.99991C1.37516 0 0.875366 0.497491 0.875366 1.11936V14.3029C0.875366 14.8999 1.37516 15.4222 1.99991 15.4222H15.1696C15.7943 15.4222 16.2941 14.9247 16.2941 14.3029V1.09448C16.3441 0.497491 15.8443 0 15.2196 0ZM5.44852 13.1089H3.17444V5.7709H5.44852V13.1089ZM4.29899 4.75104C3.54929 4.75104 2.97452 4.15405 2.97452 3.43269C2.97452 2.71133 3.57428 2.11434 4.29899 2.11434C5.02369 2.11434 5.62345 2.71133 5.62345 3.43269C5.62345 4.15405 5.07367 4.75104 4.29899 4.75104ZM14.07 13.1089H11.796V9.55183C11.796 8.7061 11.771 7.58674 10.5964 7.58674C9.39693 7.58674 9.222 8.53198 9.222 9.47721V13.1089H6.94792V5.7709H9.17202V6.79076H9.19701C9.52188 6.19377 10.2466 5.59678 11.3711 5.59678C13.6952 5.59678 14.12 7.08925 14.12 9.12897V13.1089H14.07Z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>
+                        <span class="en-text">Useful Links</span>
+                        <span class="fr-text">Liens Utiles</span>
+                    </h4>
+                    <ul class="footer-links">
+                        <li>
+                            <a href="https://github.com/safetyAI/ChatSafetyAI/blob/main/README.md#terms-of-use" target="_blank">
+                                <span class="en-text">ChatSafetyAI Terms of Use</span>
+                                <span class="fr-text">ChatSafetyAI - Conditions</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://scholar.google.com/citations?hl=en&user=l5JRP-kAAAAJ&view_op=list_works" target="_blank">
+                                <span class="en-text">SafetyAI's Research Papers</span>
+                                <span class="fr-text">Nos Articles de Recherche</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-col"></div>
+            </div>
+            <div class="footer-bottom">
+                <div>
+                    <span class="en-text">&copy; 2026 SafetyAI. Built by Antoine Tixier.</span>
+                    <span class="fr-text">&copy; 2026 SafetyAI. Conçu par Antoine Tixier.</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
