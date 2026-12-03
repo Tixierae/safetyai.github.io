@@ -48,9 +48,27 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function setLanguage(lang) {
         // Set the attribute that CSS listens for
-        html.setAttribute('data-lang', lang); 
+        html.setAttribute('data-lang', lang);
+        html.lang = lang;
         // Save to storage so it remembers on the next page
         localStorage.setItem('lang', lang); 
+    }
+
+    // Reveal the answer when someone follows or revisits its permalink.
+    function openFaqAnswer(hash) {
+        const target = document.getElementById(hash.slice(1));
+        if (target && target.matches('#faq details')) {
+            target.open = true;
+        }
+    }
+
+    if (document.getElementById('faq')) {
+        openFaqAnswer(window.location.hash);
+        window.addEventListener('hashchange', () => openFaqAnswer(window.location.hash));
+        // A link to the current hash can be followed again after the answer was closed.
+        document.querySelectorAll('a[href^="#faq-"]').forEach(link => {
+            link.addEventListener('click', () => openFaqAnswer(link.hash));
+        });
     }
 
     // --- MOBILE MENU ---

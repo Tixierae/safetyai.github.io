@@ -176,6 +176,59 @@ p { color: var(--text-muted); font-size: 1.125rem; line-height: 1.7; }
 .price-tag span { font-size: 1rem; color: var(--text-muted); font-weight: 500; }
 .dashboard-placeholder { background: var(--accent-bg); height: 450px; border-radius: var(--radius); display:flex; align-items:center; justify-content:center; border: 1px dashed var(--border-color); }
 
+/* --- FREQUENTLY ASKED QUESTIONS --- */
+html:has(#faq:target, #faq details:target) { scroll-behavior: auto; }
+#faq, #faq details { scroll-margin-top: calc(var(--header-height) + 12px); }
+#faq .container { max-width: 860px; }
+#faq details {
+    margin-bottom: 12px;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+}
+#faq summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 18px clamp(16px, 3vw, 28px);
+    border-radius: var(--radius);
+    font-weight: 600;
+    font-size: 1.125rem;
+    line-height: 1.45;
+    cursor: pointer;
+    list-style: none;
+}
+#faq summary::-webkit-details-marker { display: none; }
+#faq summary::after {
+    content: "";
+    flex: none;
+    width: 9px;
+    height: 9px;
+    border: solid var(--primary-color);
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+#faq details[open] > summary::after { transform: rotate(225deg); }
+#faq summary:hover { background-color: var(--accent-bg); }
+#faq summary:focus-visible, #faq a:focus-visible, .faq-link:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+.faq-answer {
+    padding: 0 clamp(16px, 3vw, 28px) 20px;
+    overflow-wrap: anywhere;
+}
+.faq-answer p { font-size: 1rem; margin-bottom: 1em; }
+.faq-answer strong { color: var(--text-color); }
+.faq-sources { display: block; margin-top: 0.3em; font-size: 0.9375rem; }
+.faq-answer a, .faq-link {
+    color: var(--primary-color);
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+.faq-permalink { font-size: 0.9375rem; }
+
 /* --- FOOTER (RESTORED) --- */
 footer {
     background-color: var(--footer-bg);
