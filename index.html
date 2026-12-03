@@ -1079,62 +1079,36 @@
                     </summary>
                     <div class="faq-answer">
                         <div class="en-text" lang="en">
-                            <p>It can. A photo may show an electrical cabinet clearly enough to label it, yet tell you nothing about whether the equipment has been de-energized or whether anyone has verified isolation. ChatSafetyAI can ask for missing information. Only the people doing the work can verify conditions on site.
-                                <span class="faq-sources">
-                                    <a href="assets/docs/ChatSafetyAI_benchmarking_experiments_11_24_25.pdf#page=63" target="_blank" rel="noopener">Photo assessment example in SafetyAI’s benchmark</a>
-                                </span>
-                            </p>
-                            <p>Have the crew identify the hazards first, then compare its assessment with ChatSafetyAI’s draft. Before work starts, the person responsible for the job should resolve discrepancies, verify the controls, and approve the JHA under your normal process. SafetyAI’s terms require users to verify outputs before acting on them.
-                                <span class="faq-sources">
-                                    <a href="https://github.com/safetyAI/ChatSafetyAI/blob/main/README.md#6-content" target="_blank" rel="noopener">Accuracy and user responsibilities</a>
-                                </span>
-                            </p>
+                            <p>It can. A photo may show an electrical cabinet clearly enough to label it, yet tell you nothing about whether the equipment has been de-energized or whether anyone has verified isolation. ChatSafetyAI can ask for missing information. Only the people doing the work can verify conditions on site.</p>
+                            <p>Have the crew identify the hazards first, then compare its assessment with ChatSafetyAI’s draft. Before work starts, the person responsible for the job should resolve discrepancies, verify the controls, and approve the JHA under your normal process. SafetyAI’s terms require users to verify outputs before acting on them.</p>
                         </div>
                         <div class="fr-text" lang="fr">
-                            <p>Cela peut arriver. Une photo peut montrer une armoire électrique assez nettement pour l’identifier sans indiquer si l’installation a été mise hors tension ni si quelqu’un a vérifié la consignation. ChatSafetyAI peut demander les informations manquantes. Seules les personnes sur place peuvent vérifier les conditions réelles.
-                                <span class="faq-sources">
-                                    <a href="assets/docs/ChatSafetyAI_benchmarking_experiments_11_24_25.pdf#page=63" target="_blank" rel="noopener">Exemple d’évaluation d’une photo dans le comparatif de SafetyAI</a>
-                                </span>
-                            </p>
-                            <p>Demandez d’abord à l’équipe de repérer les dangers, puis de comparer son analyse avec celle de ChatSafetyAI. Avant le début des travaux, la personne responsable doit éclaircir les divergences, vérifier les mesures de prévention et valider l’AST selon votre procédure habituelle. Les conditions d’utilisation de SafetyAI demandent aux utilisateurs de vérifier les résultats avant d’agir.
-                                <span class="faq-sources">
-                                    <a href="https://github.com/safetyAI/ChatSafetyAI/blob/main/README.md#6-content" target="_blank" rel="noopener">Exactitude des réponses et responsabilités des utilisateurs</a>
-                                </span>
-                            </p>
+                            <p>Cela peut arriver. Une photo peut montrer une armoire électrique assez nettement pour l’identifier sans indiquer si l’installation a été mise hors tension ni si quelqu’un a vérifié la consignation. ChatSafetyAI peut demander les informations manquantes. Seules les personnes sur place peuvent vérifier les conditions réelles.</p>
+                            <p>Demandez d’abord à l’équipe de repérer les dangers, puis de comparer son analyse avec celle de ChatSafetyAI. Avant le début des travaux, la personne responsable doit éclaircir les divergences, vérifier les mesures de prévention et valider l’AST selon votre procédure habituelle. Les conditions d’utilisation de SafetyAI demandent aux utilisateurs de vérifier les résultats avant d’agir.</p>
                         </div>
                     </div>
                 </details>
 
                 <details id="faq-data-privacy">
                     <summary>
-                        <span class="en-text" lang="en">Who can see our incident reports, photos, and chats? Are they used to train AI?</span>
-                        <span class="fr-text" lang="fr">Qui peut voir nos rapports d’incident, nos photos et nos conversations ? Servent-ils à entraîner des modèles d’IA ?</span>
+                        <span class="en-text" lang="en">Who can see our photos and chats? Are they used to train AI?</span>
+                        <span class="fr-text" lang="fr">Qui peut voir nos photos et nos conversations ? Servent-elles à entraîner des modèles d’IA ?</span>
                         <span class="faq-toggle-icon" aria-hidden="true"></span>
                     </summary>
                     <div class="faq-answer">
                         <div class="en-text" lang="en">
-                            <p><strong>SafetyAI never uses your ChatSafetyAI conversations to train models.</strong> Our model providers also exclude content sent through their commercial APIs from training. SafetyAI’s terms say providers may temporarily retain that content for moderation for up to 30 days, subject to provider policy. On the hosted service, user content is stored in Microsoft Azure. SafetyAI may review conversations internally to improve the service, and you can opt out by emailing <a href="mailto:antoine.tixier@safetyai.io">antoine.tixier@safetyai.io</a>.
-                                <span class="faq-sources">
-                                    <a href="https://github.com/safetyAI/ChatSafetyAI/blob/main/README.md#8-privacy--technical-specifications" target="_blank" rel="noopener">Privacy and technical terms</a>
-                                </span>
-                            </p>
-                            <p>Organizations can also deploy ChatSafetyAI in their own Azure or AWS environment. The incident datasets used to train SafetyAI’s community injury-prediction models come from a separate initiative in which participating organizations contribute historical records.
+                            <p><strong>SafetyAI never uses your ChatSafetyAI conversations to train models.</strong> Our model providers also exclude content sent through their commercial APIs from training. <a href="https://github.com/safetyAI/ChatSafetyAI/blob/main/README.md#8-privacy--technical-specifications" target="_blank" rel="noopener">SafetyAI’s terms</a> say providers may temporarily retain that content for moderation for up to 30 days, subject to provider policy.</p>
+                            <p>Organizations can also deploy ChatSafetyAI in their own Azure or AWS environment.
                                 <span class="faq-sources">
                                     <a href="#chat" target="_blank" rel="noopener">Deployment options</a>
-                                    <a href="#council" target="_blank" rel="noopener">How the SafetyAI Council uses contributed data</a>
                                 </span>
                             </p>
                         </div>
                         <div class="fr-text" lang="fr">
-                            <p><strong>SafetyAI n’utilise jamais vos conversations dans ChatSafetyAI pour entraîner des modèles.</strong> Nos fournisseurs de modèles excluent également de l’entraînement les contenus transmis par leurs API commerciales. Selon les conditions de SafetyAI, ils peuvent conserver ce contenu jusqu’à 30 jours à des fins de modération, sous réserve de leur politique de conservation. Sur le service hébergé, le contenu des utilisateurs est stocké dans Microsoft Azure. SafetyAI peut examiner des conversations en interne pour améliorer le service. Vous pouvez vous y opposer en écrivant à <a href="mailto:antoine.tixier@safetyai.io">antoine.tixier@safetyai.io</a>.
-                                <span class="faq-sources">
-                                    <a href="https://github.com/safetyAI/ChatSafetyAI/blob/main/README.md#8-privacy--technical-specifications" target="_blank" rel="noopener">Confidentialité et spécifications techniques</a>
-                                </span>
-                            </p>
-                            <p>Les organisations peuvent aussi déployer ChatSafetyAI dans leur propre environnement Azure ou AWS. Les données d’accidents qui servent à entraîner les modèles communautaires de prédiction des blessures proviennent d’une initiative distincte, à laquelle les organisations participantes contribuent en fournissant leurs historiques d’accidents.
+                            <p><strong>SafetyAI n’utilise jamais vos conversations dans ChatSafetyAI pour entraîner des modèles.</strong> Nos fournisseurs de modèles excluent également de l’entraînement les contenus transmis par leurs API commerciales. Selon <a href="https://github.com/safetyAI/ChatSafetyAI/blob/main/README.md#8-privacy--technical-specifications" target="_blank" rel="noopener">les conditions de SafetyAI</a>, ils peuvent conserver ce contenu jusqu’à 30 jours à des fins de modération, sous réserve de leur politique de conservation.</p>
+                            <p>Les organisations peuvent aussi déployer ChatSafetyAI dans leur propre environnement Azure ou AWS.
                                 <span class="faq-sources">
                                     <a href="#chat" target="_blank" rel="noopener">Options de déploiement</a>
-                                    <a href="#council" target="_blank" rel="noopener">Utilisation des données par le Conseil SafetyAI</a>
                                 </span>
                             </p>
                         </div>
@@ -1149,26 +1123,18 @@
                     </summary>
                     <div class="faq-answer">
                         <div class="en-text" lang="en">
-                            <p>Yes. Connect the relevant SharePoint folders and they appear in ChatSafetyAI as read-only, company-wide databases. Your safety team keeps editing procedures and replacing forms in SharePoint, without maintaining a second copy in ChatSafetyAI. If you upload files directly to a custom database instead, whoever manages that database replaces them when they change.
-                                <span class="faq-sources">
-                                    <a href="updates/update-008.html" target="_blank" rel="noopener">How SharePoint integration works</a>
-                                </span>
-                            </p>
+                            <p>Yes. Connect the relevant SharePoint folders and they appear in ChatSafetyAI as read-only, company-wide databases. Your safety team keeps editing procedures and replacing forms in SharePoint, without maintaining a second copy in ChatSafetyAI. If you upload files directly to a custom database instead, whoever manages that database replaces them when they change.</p>
                             <p>For example, you can keep a vault-entry procedure in one library and the company’s blank JHA in another. A supervisor can ask ChatSafetyAI to consult the procedure and fill out that particular form. A useful test is to give it a form your crews already know and check whether it uses the right revision, preserves the layout, and leaves room for the crew to resolve missing information.
                                 <span class="faq-sources">
-                                    <a href="updates/update-009.html" target="_blank" rel="noopener">See the form-filling workflow</a>
+                                    <a href="https://youtu.be/lv8CBkMGQFY?si=cGnDQacx-iS77D_0" target="_blank" rel="noopener">See the form-filling workflow</a>
                                 </span>
                             </p>
                         </div>
                         <div class="fr-text" lang="fr">
-                            <p>Oui. Une fois connectés, vos dossiers SharePoint apparaissent dans ChatSafetyAI sous forme de bases documentaires en lecture seule pour toute l’entreprise. Votre service de prévention continue de modifier les procédures et de remplacer les formulaires dans SharePoint, sans avoir à tenir à jour une seconde copie dans ChatSafetyAI. Si vous importez directement les fichiers dans une base personnalisée, la personne qui gère cette base doit remplacer les documents qui changent.
-                                <span class="faq-sources">
-                                    <a href="updates/update-008.html" target="_blank" rel="noopener">Fonctionnement de l’intégration SharePoint</a>
-                                </span>
-                            </p>
+                            <p>Oui. Une fois connectés, vos dossiers SharePoint apparaissent dans ChatSafetyAI sous forme de bases documentaires en lecture seule pour toute l’entreprise. Votre service de prévention continue de modifier les procédures et de remplacer les formulaires dans SharePoint, sans avoir à tenir à jour une seconde copie dans ChatSafetyAI. Si vous importez directement les fichiers dans une base personnalisée, la personne qui gère cette base doit remplacer les documents qui changent.</p>
                             <p>Par exemple, vous pouvez conserver une procédure d’accès à une chambre souterraine dans une bibliothèque et le formulaire d’AST vierge dans une autre. Le responsable de chantier peut demander à ChatSafetyAI de consulter la procédure et de remplir ce formulaire précis. Faites l’essai avec un formulaire familier de vos équipes : vérifiez la version utilisée, la mise en page et les champs qu’il reste à compléter sur le terrain.
                                 <span class="faq-sources">
-                                    <a href="updates/update-009.html" target="_blank" rel="noopener">Voir comment le formulaire est rempli</a>
+                                    <a href="https://youtu.be/lv8CBkMGQFY?si=cGnDQacx-iS77D_0" target="_blank" rel="noopener">Voir comment le formulaire est rempli</a>
                                 </span>
                             </p>
                         </div>
