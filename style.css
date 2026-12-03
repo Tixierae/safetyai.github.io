@@ -178,56 +178,151 @@ p { color: var(--text-muted); font-size: 1.125rem; line-height: 1.7; }
 
 /* --- FREQUENTLY ASKED QUESTIONS --- */
 html:has(#faq:target, #faq details:target) { scroll-behavior: auto; }
-#faq, #faq details { scroll-margin-top: calc(var(--header-height) + 12px); }
-#faq .container { max-width: 860px; }
-#faq details {
+#faq, #faq details { scroll-margin-top: calc(var(--header-height) + 16px); }
+#faq {
+    background: var(--accent-bg);
+    padding-block: clamp(56px, 7vw, 100px);
+    --faq-inset: clamp(18px, 2.5vw, 32px);
+}
+.faq-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2.35fr);
+    gap: clamp(32px, 4vw, 64px);
+    align-items: start;
+}
+#faq-heading {
+    position: sticky;
+    top: calc(var(--header-height) + 32px);
+    margin: 0;
+    text-align: left;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    font-size: clamp(2.2rem, 3.3vw, 3rem);
+}
+.faq-product {
+    display: block;
     margin-bottom: 12px;
+    color: var(--primary-color);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    letter-spacing: normal;
+}
+.faq-items { display: grid; gap: 14px; }
+#faq details {
+    min-width: 0;
     background: var(--card-bg);
     border: 1px solid var(--border-color);
-    border-radius: var(--radius);
+    border-radius: 16px;
+    box-shadow: var(--shadow-sm);
+    transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+#faq details[open] {
+    border-color: var(--primary-color);
+    border-color: color-mix(in srgb, var(--primary-color) 45%, var(--border-color));
+    box-shadow: var(--shadow-md);
 }
 #faq summary {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 20px;
-    padding: 18px clamp(16px, 3vw, 28px);
-    border-radius: var(--radius);
+    gap: clamp(12px, 2vw, 24px);
+    min-height: 74px;
+    padding: 20px var(--faq-inset);
+    border-radius: 15px;
+    color: var(--text-color);
+    font-size: clamp(1.1875rem, 1.55vw, 1.375rem);
     font-weight: 600;
-    font-size: 1.125rem;
-    line-height: 1.45;
+    line-height: 1.35;
+    letter-spacing: -0.02em;
     cursor: pointer;
     list-style: none;
 }
 #faq summary::-webkit-details-marker { display: none; }
-#faq summary::after {
-    content: "";
+.faq-toggle-icon {
     flex: none;
-    width: 9px;
-    height: 9px;
-    border: solid var(--primary-color);
-    border-width: 0 2px 2px 0;
-    transform: rotate(45deg);
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--accent-bg);
+    color: var(--primary-color);
 }
-#faq details[open] > summary::after { transform: rotate(225deg); }
-#faq summary:hover { background-color: var(--accent-bg); }
+.faq-toggle-icon::before, .faq-toggle-icon::after {
+    content: "";
+    grid-area: 1 / 1;
+    width: 12px;
+    border-top: 2px solid currentColor;
+}
+.faq-toggle-icon::after {
+    transform: rotate(90deg);
+    transition: transform 220ms ease;
+}
+#faq details[open] .faq-toggle-icon {
+    background: var(--primary-color);
+    color: var(--card-bg);
+}
+#faq details[open] .faq-toggle-icon::after { transform: rotate(0); }
+@media (hover: hover) {
+    #faq details:has(> summary:hover) { border-color: var(--primary-color); box-shadow: var(--shadow-md); }
+    #faq summary:hover { background-color: var(--accent-bg); color: var(--primary-hover); }
+    #faq summary:hover .faq-toggle-icon { background: var(--primary-color); color: var(--card-bg); }
+}
 #faq summary:focus-visible, #faq a:focus-visible, .faq-link:focus-visible {
     outline: 2px solid var(--primary-color);
-    outline-offset: 2px;
+    outline-offset: 3px;
 }
-.faq-answer {
-    padding: 0 clamp(16px, 3vw, 28px) 20px;
-    overflow-wrap: anywhere;
+.faq-answer { min-height: 0; overflow: hidden; overflow-wrap: anywhere; }
+.faq-answer > div {
+    margin-inline: var(--faq-inset);
+    padding-block: 20px 26px;
+    border-top: 1px solid var(--border-color);
 }
-.faq-answer p { font-size: 1rem; margin-bottom: 1em; }
+.faq-answer p { font-size: clamp(1rem, 1.2vw, 1.0625rem); line-height: 1.65; }
+.faq-answer p + p { margin-top: 1.35em; }
 .faq-answer strong { color: var(--text-color); }
-.faq-sources { display: block; margin-top: 0.3em; font-size: 0.9375rem; }
+#faq-why-chatsafetyai .faq-answer p > strong:first-child { display: block; margin-bottom: 0.25em; }
+.faq-sources {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+    margin-top: 0.55rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
 .faq-answer a, .faq-link {
     color: var(--primary-color);
     text-decoration: underline;
-    text-underline-offset: 0.15em;
+    text-underline-offset: 0.2em;
 }
-.faq-permalink { font-size: 0.9375rem; }
+.faq-answer a:hover, .faq-link:hover { color: var(--primary-hover); }
+@media (max-width: 900px) {
+    .faq-layout { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+    #faq-heading { position: static; }
+}
+@media (prefers-reduced-motion: no-preference) {
+    /* Native disclosure still works in browsers without ::details-content. */
+    @supports selector(details::details-content) and (transition-behavior: allow-discrete) {
+        #faq details::details-content {
+            display: grid;
+            grid-template-rows: 0fr;
+            opacity: 0;
+            transition: grid-template-rows 240ms ease, opacity 180ms ease,
+                        content-visibility 240ms allow-discrete;
+        }
+        #faq details[open]::details-content { grid-template-rows: 1fr; opacity: 1; }
+    }
+    @supports not selector(details::details-content) {
+        #faq details[open] .faq-answer { animation: faq-reveal 200ms ease-out; }
+        @keyframes faq-reveal {
+            from { opacity: 0; transform: translateY(-4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    #faq details, #faq summary, .faq-toggle-icon, .faq-toggle-icon::after { transition: none; }
+}
 
 /* --- FOOTER (RESTORED) --- */
 footer {
