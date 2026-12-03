@@ -50,6 +50,8 @@ document.addEventListener('DOMContentLoaded', () => {
         // Set the attribute that CSS listens for
         html.setAttribute('data-lang', lang);
         html.lang = lang;
+        const homeLabel = lang === 'fr' ? 'Accueil SafetyAI' : 'SafetyAI home';
+        document.querySelectorAll('a.logo').forEach(link => link.setAttribute('aria-label', homeLabel));
         // Save to storage so it remembers on the next page
         localStorage.setItem('lang', lang); 
     }
