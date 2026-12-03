@@ -11,7 +11,7 @@
 
     <meta property="og:image" content="assets/img/logo.png"/>
 
-    <link rel="stylesheet" href="style.css?v=faq-2">
+    <link rel="stylesheet" href="style.css?v=faq-3">
     <link rel="stylesheet" href="release-banner.css">
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -893,52 +893,136 @@
             <div class="faq-items">
                 <details id="faq-why-chatsafetyai" open>
                     <summary>
-                        <span class="en-text" lang="en">If ChatSafetyAI uses models from OpenAI, Google, and Anthropic, why wouldn’t I just use ChatGPT, Gemini, or Claude?</span>
-                        <span class="fr-text" lang="fr">Si ChatSafetyAI utilise des modèles d’OpenAI, de Google et d’Anthropic, pourquoi ne pas utiliser directement ChatGPT, Gemini ou Claude ?</span>
+                        <span class="en-text" lang="en">Why use ChatSafetyAI instead of going directly to ChatGPT, Gemini, or Claude?</span>
+                        <span class="fr-text" lang="fr">Pourquoi utiliser ChatSafetyAI plutôt que de s’adresser directement à ChatGPT, Gemini ou Claude ?</span>
                         <span class="faq-toggle-icon" aria-hidden="true"></span>
                     </summary>
                     <div class="faq-answer">
                         <div class="en-text" lang="en">
-                            <p><strong>ChatSafetyAI combines those models with safety methods and injury data that a general chatbot doesn’t come with out of the box.</strong> Ask it to run a High-Energy Control Assessment (HECA) on a lifting operation. It can identify the suspended load, ask what keeps workers out of its path, and calculate the HECA score based on which high-energy hazards have direct controls. Ask what injuries are most likely for that task and it can call SafetyAI’s <strong>Super Predictive Models</strong> to estimate injury type, severity, and energy source. The research behind those models drew on roughly 57,000 accident records from nine companies in construction, electric transmission and distribution, and oil and gas.
+                            <p>General-purpose chatbots are built for broad, everyday tasks—not the high-stakes realities of occupational health, safety, and environment (OHSE). When used in the field, off-the-shelf models rely on generic internet data, require complex prompt engineering, and can produce inconsistent formatting or ungrounded answers.
                                 <span class="faq-sources">
-                                    <a href="assets/docs/ChatSafetyAI_benchmarking_experiments_11_24_25.pdf" target="_blank" rel="noopener">HECA comparison and examples</a>
-                                    <a href="assets/docs/safer_together_tixier_2023.pdf" target="_blank" rel="noopener">Predictive model research</a>
+                                    <a href="assets/docs/ChatSafetyAI_benchmarking_experiments_11_24_25.pdf" target="_blank" rel="noopener">SafetyAI’s comparison of ChatSafetyAI, ChatGPT, Gemini, and Claude</a>
                                 </span>
                             </p>
-                            <p><strong>Your crew can give it one request, and ChatSafetyAI selects and combines the tools the job calls for.</strong> It can mark the relevant equipment or energy sources directly on a site photo with boxes or outlines, look up a regulation on official sources for the jurisdiction, and turn a recorded crew brief into a PDF or presentation in your company’s layout. In the 75-second vault replacement demo, it searches one company database for best practices, retrieves the blank Job Hazard Analysis (JHA) form from another, annotates the photos, and fills out the form for the crew to review.
+                            <p><strong>ChatSafetyAI</strong> bridges that gap. It acts as an intelligent, domain-specific customization layer between frontier language models and your field teams, combining peer-reviewed safety science, proprietary predictive models, and enterprise-grade security into workflows crews can use immediately.</p>
+                            <h3>1. Multi-Model Power Without Vendor Lock-In</h3>
+                            <p>ChatSafetyAI is independent of any single AI provider. Instead of locking your organization into one model's quirks, it dynamically routes tasks across GPT, Gemini, Claude, and other leading models—combining their unique strengths within a single request and seamlessly adopting better models as they emerge.
                                 <span class="faq-sources">
-                                    <a href="https://youtu.be/lv8CBkMGQFY" target="_blank" rel="noopener">Watch the vault replacement demo</a>
-                                    <a href="updates/update-001.html" target="_blank" rel="noopener">How regulation lookups work</a>
-                                    <a href="updates/update-009.html" target="_blank" rel="noopener">Photo and document tools</a>
+                                    <a href="https://github.com/safetyAI/ChatSafetyAI" target="_blank" rel="noopener">ChatSafetyAI technical documentation and release history</a>
                                 </span>
                             </p>
-                            <p><strong>Your organization supplies the rules and records specific to its work.</strong> Connect a SharePoint library or upload procedures, forms, and past incident reports so crews can ask questions against the documents your safety team maintains. Organizations can also deploy ChatSafetyAI in their own Azure or AWS environment. You can build parts of this around a general-purpose assistant. What you get with ChatSafetyAI is the injury models, safety assessments, regulatory lookups, and field tools already built to work together.
+                            <h3>2. Grounded in Peer-Reviewed Safety Science</h3>
+                            <p>Developed by SafetyAI’s research team—pioneers who have applied machine learning to construction safety since 2012, with over 200 published papers and roughly 14,000 citations—ChatSafetyAI embeds proven safety frameworks directly into its logic:</p>
+                            <ul>
+                                <li><strong>Energy-Based Safety &amp; HECA:</strong> Built on research that shapes modern field OHSE practice (including work from the Construction Safety Research Alliance, directed by SafetyAI co-founder Dr. Matthew Hallowell), ChatSafetyAI conducts rigorous High-Energy Control Assessments (HECA), accurately distinguishes direct from alternative controls, and applies the Safety Classification and Learning (SCL) model.
+                                    <span class="faq-sources">
+                                        <a href="https://www.colorado.edu/lab/csra/dr-matthew-hallowell" target="_blank" rel="noopener">Dr. Hallowell’s CSRA profile</a>
+                                        <a href="#team" target="_blank" rel="noopener">Founders’ backgrounds and publications</a>
+                                    </span>
+                                </li>
+                                <li><strong>Visual Site Diagnostics:</strong> Unlike generic chatbots that struggle to consistently annotate images, ChatSafetyAI detects high-energy hazards in job-site photos, applies visual bounding boxes and segmentation masks, calculates HECA scores, and recommends targeted controls.
+                                    <span class="faq-sources">
+                                        <a href="assets/docs/ChatSafetyAI_benchmarking_experiments_11_24_25.pdf#page=50" target="_blank" rel="noopener">Photo-based HECA examples and comparison</a>
+                                    </span>
+                                </li>
+                            </ul>
+                            <h3>3. Powered by Proprietary Predictive Models &amp; Real Field Data</h3>
+                            <p>While vanilla LLMs predict text based on internet patterns, ChatSafetyAI integrates directly with SafetyAI’s <strong>Super Predictive Models</strong>. Through the <em>SaferTogether</em> initiative, SafetyAI Council members pool tens of thousands of anonymized incident cases spanning three decades across nearly every industry. This real-world dataset allows ChatSafetyAI to forecast likely injury types and severities and cite similar historical incidents.
                                 <span class="faq-sources">
-                                    <a href="updates/update-008.html" target="_blank" rel="noopener">SharePoint integration</a>
-                                    <a href="#chat" target="_blank" rel="noopener">Deployment options</a>
+                                    <a href="assets/docs/safer_together_tixier_2023.pdf" target="_blank" rel="noopener">SaferTogether study</a>
+                                    <a href="https://doi.org/10.1016/j.autcon.2016.05.016" target="_blank" rel="noopener">Peer-reviewed injury prediction research</a>
                                 </span>
                             </p>
+                            <h3>4. Built With Field Crews, For Field Crews</h3>
+                            <p>SafetyAI researchers collaborate directly with companies on the SafetyAI Council to translate real-world wish lists and on-the-job testing into ready-to-use workflows. Crews don't need to write specialist prompts to get reliable results—they can transcribe field voice notes, summarize safety meetings, and export standardized PDF reports, Excel workbooks, or branded slide decks in one click.
+                                <span class="faq-sources">
+                                    <a href="#council" target="_blank" rel="noopener">SafetyAI Council</a>
+                                    <a href="updates/update-009.html" target="_blank" rel="noopener">Field workflows and document generation</a>
+                                </span>
+                            </p>
+                            <h3>5. Enterprise Integration, Guardrails, and Zero-Leak Privacy</h3>
+                            <p>ChatSafetyAI is engineered for corporate compliance and strict data governance:</p>
+                            <ul>
+                                <li><strong>Connected Knowledge:</strong> Connect internal SharePoint libraries, verify compliance against official jurisdiction-specific regulations with citations, and integrate workflows via API.
+                                    <span class="faq-sources">
+                                        <a href="updates/update-008.html" target="_blank" rel="noopener">SharePoint integration</a>
+                                        <a href="updates/update-001.html" target="_blank" rel="noopener">Regulatory lookups and citations</a>
+                                    </span>
+                                </li>
+                                <li><strong>Built-In Guardrails &amp; Redaction:</strong> Workplace guardrails automatically block off-topic queries, while default privacy filters redact personal names and blur faces and company logos in uploaded photos.
+                                    <span class="faq-sources">
+                                        <a href="assets/docs/ChatSafetyAI_benchmarking_experiments_11_24_25.pdf" target="_blank" rel="noopener">Guardrail and anonymization examples</a>
+                                    </span>
+                                </li>
+                                <li><strong>Total Data Control:</strong> SafetyAI never uses your conversations to train models. For maximum security, enterprises can deploy ChatSafetyAI directly inside their own Azure or AWS cloud environment, ensuring no user data ever leaves your virtual network.
+                                    <span class="faq-sources">
+                                        <a href="#faq-data-privacy" target="_blank" rel="noopener">Privacy and deployment details</a>
+                                    </span>
+                                </li>
+                            </ul>
                         </div>
                         <div class="fr-text" lang="fr">
-                            <p><strong>ChatSafetyAI associe ces modèles à des méthodes de prévention et à des données d’accidents qu’un assistant généraliste n’intègre pas d’emblée.</strong> Demandez-lui d’évaluer la maîtrise des dangers à haute énergie (HECA) lors d’un levage. Il peut repérer la charge suspendue, demander ce qui empêche les travailleurs de se trouver sur sa trajectoire, puis calculer le score HECA en fonction des dangers pour lesquels une mesure de maîtrise directe est en place. Demandez-lui quelles blessures sont les plus probables pour cette tâche et il peut faire appel aux <strong>Super Modèles Prédictifs</strong> de SafetyAI pour estimer le type de blessure, sa gravité et la source d’énergie en cause. Ces travaux s’appuient sur environ 57 000 dossiers d’accidents de neuf entreprises de la construction, du transport et de la distribution d’électricité, et du secteur pétrolier et gazier.
+                            <p>Les assistants conversationnels généralistes sont conçus pour les tâches du quotidien, loin des enjeux de la santé, de la sécurité et de l’environnement (SSE) sur le terrain. Utilisés tels quels sur un chantier, ces modèles s’appuient sur des données générales issues d’Internet, nécessitent des consignes complexes et peuvent produire des réponses mal étayées ou de format variable.
                                 <span class="faq-sources">
-                                    <a href="assets/docs/ChatSafetyAI_benchmarking_experiments_11_24_25.pdf" target="_blank" rel="noopener">Comparaison et exemples d’évaluations HECA</a>
-                                    <a href="assets/docs/safer_together_tixier_2023.pdf" target="_blank" rel="noopener">Étude sur les modèles prédictifs</a>
+                                    <a href="assets/docs/ChatSafetyAI_benchmarking_experiments_11_24_25.pdf" target="_blank" rel="noopener">Comparatif de ChatSafetyAI, ChatGPT, Gemini et Claude réalisé par SafetyAI</a>
                                 </span>
                             </p>
-                            <p><strong>Votre équipe formule une seule demande et ChatSafetyAI choisit et combine les outils adaptés à la tâche.</strong> Il peut encadrer ou détourer les équipements et les sources d’énergie sur une photo de chantier, rechercher un texte réglementaire auprès des autorités compétentes et transformer l’enregistrement d’une réunion préparatoire en PDF ou en présentation reprenant votre mise en page. Dans la démo de 75 secondes sur le remplacement d’une chambre souterraine, il consulte les bonnes pratiques dans une base de l’entreprise, récupère le formulaire vierge d’analyse de la sécurité des tâches (AST) dans une autre, annote les photos et remplit le formulaire pour que l’équipe le vérifie.
+                            <p><strong>ChatSafetyAI</strong> répond à ce besoin. Il ajoute une couche de personnalisation spécialisée entre les modèles de langage de pointe et vos équipes terrain. Il associe des travaux de recherche en sécurité évalués par les pairs, des modèles prédictifs propriétaires et des mécanismes de sécurité adaptés aux entreprises dans des outils que les équipes peuvent utiliser immédiatement.</p>
+                            <h3>1. Plusieurs modèles sans dépendre d’un seul fournisseur</h3>
+                            <p>ChatSafetyAI est indépendant de tout fournisseur d’IA. Votre organisation n’est pas tributaire des particularités d’un seul modèle. ChatSafetyAI répartit les tâches entre GPT, Gemini, Claude et d’autres modèles de pointe pour combiner leurs points forts au sein d’une même demande et intégrer de meilleurs modèles à mesure qu’ils apparaissent.
                                 <span class="faq-sources">
-                                    <a href="https://youtu.be/lv8CBkMGQFY" target="_blank" rel="noopener">Voir la démo du remplacement de chambre</a>
-                                    <a href="updates/update-001.html" target="_blank" rel="noopener">Recherche de textes réglementaires</a>
-                                    <a href="updates/update-009.html" target="_blank" rel="noopener">Outils pour les photos et les documents</a>
+                                    <a href="https://github.com/safetyAI/ChatSafetyAI" target="_blank" rel="noopener">Documentation technique et historique des versions de ChatSafetyAI</a>
                                 </span>
                             </p>
-                            <p><strong>Votre organisation fournit les règles et les documents propres à ses activités.</strong> Connectez une bibliothèque SharePoint ou importez vos procédures, formulaires et rapports d’incident pour que les équipes puissent interroger la documentation tenue à jour par votre service de prévention. Vous pouvez aussi déployer ChatSafetyAI dans votre propre environnement Azure ou AWS. Il est possible de développer une partie de ces fonctionnalités autour d’un assistant généraliste. Avec ChatSafetyAI, les modèles de prédiction des blessures, les évaluations de risques, la recherche réglementaire et les outils de terrain fonctionnent déjà ensemble.
+                            <h3>2. Des fondements scientifiques en sécurité évalués par les pairs</h3>
+                            <p>L’équipe de recherche de SafetyAI compte parmi les pionniers de l’apprentissage automatique appliqué à la sécurité dans la construction depuis 2012. Ses chercheurs totalisent plus de 200 publications et environ 14 000 citations. ChatSafetyAI intègre directement des méthodes de prévention éprouvées :</p>
+                            <ul>
+                                <li><strong>Prévention fondée sur les énergies et HECA :</strong> ChatSafetyAI s’appuie sur les recherches qui orientent les pratiques SSE sur le terrain, notamment celles de la Construction Safety Research Alliance, dirigée par le Dr Matthew Hallowell, cofondateur de SafetyAI. Il évalue rigoureusement la maîtrise des dangers à haute énergie (HECA), distingue avec précision les mesures de maîtrise directes des mesures alternatives et applique le modèle Safety Classification and Learning (SCL).
+                                    <span class="faq-sources">
+                                        <a href="https://www.colorado.edu/lab/csra/dr-matthew-hallowell" target="_blank" rel="noopener">Profil du Dr Hallowell à la CSRA</a>
+                                        <a href="#team" target="_blank" rel="noopener">Parcours et publications des fondateurs</a>
+                                    </span>
+                                </li>
+                                <li><strong>Analyse visuelle du chantier :</strong> Les assistants généralistes ont du mal à annoter des images de façon régulière. ChatSafetyAI détecte les dangers à haute énergie sur les photos de chantier, les signale à l’aide de cadres et de masques de segmentation, calcule les scores HECA et recommande des mesures de prévention ciblées.
+                                    <span class="faq-sources">
+                                        <a href="assets/docs/ChatSafetyAI_benchmarking_experiments_11_24_25.pdf#page=50" target="_blank" rel="noopener">Exemples et comparaison d’évaluations HECA sur photos</a>
+                                    </span>
+                                </li>
+                            </ul>
+                            <h3>3. Des modèles prédictifs propriétaires alimentés par des données de terrain</h3>
+                            <p>Les modèles de langage généralistes prédisent du texte à partir de régularités observées sur Internet. ChatSafetyAI accède directement aux <strong>Super Modèles Prédictifs</strong> de SafetyAI. Dans le cadre de l’initiative <em>SaferTogether</em>, les membres du Conseil SafetyAI mettent en commun des dizaines de milliers de dossiers d’incidents anonymisés qui couvrent trois décennies et presque tous les secteurs d’activité. Ces données de terrain permettent à ChatSafetyAI de prévoir les types de blessures les plus probables et leur gravité, et de citer des incidents similaires survenus par le passé.
                                 <span class="faq-sources">
-                                    <a href="updates/update-008.html" target="_blank" rel="noopener">Intégration de SharePoint</a>
-                                    <a href="#chat" target="_blank" rel="noopener">Options de déploiement</a>
+                                    <a href="assets/docs/safer_together_tixier_2023.pdf" target="_blank" rel="noopener">Étude SaferTogether</a>
+                                    <a href="https://doi.org/10.1016/j.autcon.2016.05.016" target="_blank" rel="noopener">Recherche sur la prédiction des blessures évaluée par les pairs</a>
                                 </span>
                             </p>
+                            <h3>4. Conçu avec les équipes terrain, pour les équipes terrain</h3>
+                            <p>Les chercheurs de SafetyAI travaillent directement avec les entreprises du Conseil SafetyAI. Les demandes des équipes et leurs essais sur les chantiers guident la création d’outils prêts à l’emploi. Sans avoir à rédiger de consignes spécialisées, les équipes peuvent obtenir des résultats fiables et, en un clic, transcrire des notes vocales de terrain, résumer des réunions de sécurité et exporter des rapports PDF normalisés, des classeurs Excel ou des présentations à leurs couleurs.
+                                <span class="faq-sources">
+                                    <a href="#council" target="_blank" rel="noopener">Conseil SafetyAI</a>
+                                    <a href="updates/update-009.html" target="_blank" rel="noopener">Outils de terrain et génération de documents</a>
+                                </span>
+                            </p>
+                            <h3>5. Intégration en entreprise, garde-fous et confidentialité sans fuite de données</h3>
+                            <p>ChatSafetyAI est conçu pour répondre aux exigences de conformité et de gouvernance des données des entreprises :</p>
+                            <ul>
+                                <li><strong>Accès aux sources documentaires :</strong> Connectez vos bibliothèques SharePoint internes, vérifiez la conformité au regard des textes réglementaires officiels applicables dans votre territoire, références à l’appui, et intégrez les outils via une API.
+                                    <span class="faq-sources">
+                                        <a href="updates/update-008.html" target="_blank" rel="noopener">Intégration de SharePoint</a>
+                                        <a href="updates/update-001.html" target="_blank" rel="noopener">Recherche et citation des textes réglementaires</a>
+                                    </span>
+                                </li>
+                                <li><strong>Garde-fous et masquage intégrés :</strong> Les garde-fous bloquent automatiquement les demandes sans rapport avec le travail. Par défaut, les filtres de confidentialité masquent les noms de personnes et floutent les visages et les logos d’entreprise sur les photos importées.
+                                    <span class="faq-sources">
+                                        <a href="assets/docs/ChatSafetyAI_benchmarking_experiments_11_24_25.pdf" target="_blank" rel="noopener">Exemples de garde-fous et d’anonymisation</a>
+                                    </span>
+                                </li>
+                                <li><strong>Maîtrise complète des données :</strong> SafetyAI n’utilise jamais vos conversations pour entraîner des modèles. Pour une sécurité maximale, votre entreprise peut déployer ChatSafetyAI dans son propre environnement cloud Azure ou AWS. Aucune donnée utilisateur ne quitte alors votre réseau virtuel.
+                                    <span class="faq-sources">
+                                        <a href="#faq-data-privacy" target="_blank" rel="noopener">Confidentialité et options de déploiement</a>
+                                    </span>
+                                </li>
+                            </ul>
                         </div>
                     </div>
                 </details>

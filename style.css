@@ -278,10 +278,12 @@ html:has(#faq:target, #faq details:target) { scroll-behavior: auto; }
     padding-block: 20px 26px;
     border-top: 1px solid var(--border-color);
 }
-.faq-answer p { font-size: clamp(1rem, 1.2vw, 1.0625rem); line-height: 1.65; }
+.faq-answer p, .faq-answer li { font-size: clamp(1rem, 1.2vw, 1.0625rem); line-height: 1.65; }
 .faq-answer p + p { margin-top: 1.35em; }
 .faq-answer strong { color: var(--text-color); }
-#faq-why-chatsafetyai .faq-answer p > strong:first-child { display: block; margin-bottom: 0.25em; }
+.faq-answer h3 { margin: 1.5em 0 0.4em; font-size: 1.125rem; line-height: 1.4; }
+.faq-answer ul { margin-top: 0.65em; padding-inline-start: 1.3em; list-style: disc; color: var(--text-muted); }
+.faq-answer li + li { margin-top: 0.8em; }
 .faq-sources {
     display: flex;
     flex-wrap: wrap;
