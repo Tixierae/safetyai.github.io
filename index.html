@@ -11,7 +11,7 @@
 
     <meta property="og:image" content="assets/img/logo.png"/>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=faq-2">
     <link rel="stylesheet" href="release-banner.css">
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -884,262 +884,247 @@
     </section>
 
     <section id="faq" aria-labelledby="faq-heading">
-        <div class="container">
+        <div class="container faq-layout">
             <h2 id="faq-heading">
-                <span class="en-text">ChatSafetyAI frequently asked questions</span>
-                <span class="fr-text" lang="fr">Questions fréquentes sur ChatSafetyAI</span>
+                <span class="faq-product">ChatSafetyAI</span>
+                <span class="en-text">Frequently asked questions</span>
+                <span class="fr-text" lang="fr">Questions fréquentes</span>
             </h2>
-            <details id="faq-why-chatsafetyai" open>
-                <summary>
-                    <span class="en-text" lang="en">If ChatSafetyAI uses models from OpenAI, Google, and Anthropic, why wouldn’t I just use ChatGPT, Gemini, or Claude?</span>
-                    <span class="fr-text" lang="fr">Si ChatSafetyAI utilise des modèles d’OpenAI, de Google et d’Anthropic, pourquoi ne pas utiliser directement ChatGPT, Gemini ou Claude ?</span>
-                </summary>
-                <div class="faq-answer">
-                    <div class="en-text" lang="en">
-                        <p><strong>ChatSafetyAI combines those models with safety methods and injury data that a general chatbot doesn’t come with out of the box.</strong> Ask it to run a High-Energy Control Assessment (HECA) on a lifting operation. It can identify the suspended load, ask what keeps workers out of its path, and calculate the HECA score based on which high-energy hazards have direct controls. Ask what injuries are most likely for that task and it can call SafetyAI’s <strong>Super Predictive Models</strong> to estimate injury type, severity, and energy source. The research behind those models drew on roughly 57,000 accident records from nine companies in construction, electric transmission and distribution, and oil and gas.
-                            <span class="faq-sources">
-                                <a href="assets/docs/ChatSafetyAI_benchmarking_experiments_11_24_25.pdf" target="_blank" rel="noopener">HECA comparison and examples</a> ·
-                                <a href="assets/docs/safer_together_tixier_2023.pdf" target="_blank" rel="noopener">Predictive model research</a>
-                            </span>
-                        </p>
-                        <p><strong>Your crew can give it one request, and ChatSafetyAI selects and combines the tools the job calls for.</strong> It can mark the relevant equipment or energy sources directly on a site photo with boxes or outlines, look up a regulation on official sources for the jurisdiction, and turn a recorded crew brief into a PDF or presentation in your company’s layout. In the 75-second vault replacement demo, it searches one company database for best practices, retrieves the blank Job Hazard Analysis (JHA) form from another, annotates the photos, and fills out the form for the crew to review.
-                            <span class="faq-sources">
-                                <a href="https://youtu.be/lv8CBkMGQFY" target="_blank" rel="noopener">Watch the vault replacement demo</a> ·
-                                <a href="updates/update-001.html" target="_blank" rel="noopener">How regulation lookups work</a> ·
-                                <a href="updates/update-009.html" target="_blank" rel="noopener">Photo and document tools</a>
-                            </span>
-                        </p>
-                        <p><strong>Your organization supplies the rules and records specific to its work.</strong> Connect a SharePoint library or upload procedures, forms, and past incident reports so crews can ask questions against the documents your safety team maintains. Organizations can also deploy ChatSafetyAI in their own Azure or AWS environment. You can build parts of this around a general-purpose assistant. What you get with ChatSafetyAI is the injury models, safety assessments, regulatory lookups, and field tools already built to work together.
-                            <span class="faq-sources">
-                                <a href="updates/update-008.html" target="_blank" rel="noopener">SharePoint integration</a> ·
-                                <a href="#chat" target="_blank" rel="noopener">Deployment options</a>
-                            </span>
-                        </p>
+            <div class="faq-items">
+                <details id="faq-why-chatsafetyai" open>
+                    <summary>
+                        <span class="en-text" lang="en">If ChatSafetyAI uses models from OpenAI, Google, and Anthropic, why wouldn’t I just use ChatGPT, Gemini, or Claude?</span>
+                        <span class="fr-text" lang="fr">Si ChatSafetyAI utilise des modèles d’OpenAI, de Google et d’Anthropic, pourquoi ne pas utiliser directement ChatGPT, Gemini ou Claude ?</span>
+                        <span class="faq-toggle-icon" aria-hidden="true"></span>
+                    </summary>
+                    <div class="faq-answer">
+                        <div class="en-text" lang="en">
+                            <p><strong>ChatSafetyAI combines those models with safety methods and injury data that a general chatbot doesn’t come with out of the box.</strong> Ask it to run a High-Energy Control Assessment (HECA) on a lifting operation. It can identify the suspended load, ask what keeps workers out of its path, and calculate the HECA score based on which high-energy hazards have direct controls. Ask what injuries are most likely for that task and it can call SafetyAI’s <strong>Super Predictive Models</strong> to estimate injury type, severity, and energy source. The research behind those models drew on roughly 57,000 accident records from nine companies in construction, electric transmission and distribution, and oil and gas.
+                                <span class="faq-sources">
+                                    <a href="assets/docs/ChatSafetyAI_benchmarking_experiments_11_24_25.pdf" target="_blank" rel="noopener">HECA comparison and examples</a>
+                                    <a href="assets/docs/safer_together_tixier_2023.pdf" target="_blank" rel="noopener">Predictive model research</a>
+                                </span>
+                            </p>
+                            <p><strong>Your crew can give it one request, and ChatSafetyAI selects and combines the tools the job calls for.</strong> It can mark the relevant equipment or energy sources directly on a site photo with boxes or outlines, look up a regulation on official sources for the jurisdiction, and turn a recorded crew brief into a PDF or presentation in your company’s layout. In the 75-second vault replacement demo, it searches one company database for best practices, retrieves the blank Job Hazard Analysis (JHA) form from another, annotates the photos, and fills out the form for the crew to review.
+                                <span class="faq-sources">
+                                    <a href="https://youtu.be/lv8CBkMGQFY" target="_blank" rel="noopener">Watch the vault replacement demo</a>
+                                    <a href="updates/update-001.html" target="_blank" rel="noopener">How regulation lookups work</a>
+                                    <a href="updates/update-009.html" target="_blank" rel="noopener">Photo and document tools</a>
+                                </span>
+                            </p>
+                            <p><strong>Your organization supplies the rules and records specific to its work.</strong> Connect a SharePoint library or upload procedures, forms, and past incident reports so crews can ask questions against the documents your safety team maintains. Organizations can also deploy ChatSafetyAI in their own Azure or AWS environment. You can build parts of this around a general-purpose assistant. What you get with ChatSafetyAI is the injury models, safety assessments, regulatory lookups, and field tools already built to work together.
+                                <span class="faq-sources">
+                                    <a href="updates/update-008.html" target="_blank" rel="noopener">SharePoint integration</a>
+                                    <a href="#chat" target="_blank" rel="noopener">Deployment options</a>
+                                </span>
+                            </p>
+                        </div>
+                        <div class="fr-text" lang="fr">
+                            <p><strong>ChatSafetyAI associe ces modèles à des méthodes de prévention et à des données d’accidents qu’un assistant généraliste n’intègre pas d’emblée.</strong> Demandez-lui d’évaluer la maîtrise des dangers à haute énergie (HECA) lors d’un levage. Il peut repérer la charge suspendue, demander ce qui empêche les travailleurs de se trouver sur sa trajectoire, puis calculer le score HECA en fonction des dangers pour lesquels une mesure de maîtrise directe est en place. Demandez-lui quelles blessures sont les plus probables pour cette tâche et il peut faire appel aux <strong>Super Modèles Prédictifs</strong> de SafetyAI pour estimer le type de blessure, sa gravité et la source d’énergie en cause. Ces travaux s’appuient sur environ 57 000 dossiers d’accidents de neuf entreprises de la construction, du transport et de la distribution d’électricité, et du secteur pétrolier et gazier.
+                                <span class="faq-sources">
+                                    <a href="assets/docs/ChatSafetyAI_benchmarking_experiments_11_24_25.pdf" target="_blank" rel="noopener">Comparaison et exemples d’évaluations HECA</a>
+                                    <a href="assets/docs/safer_together_tixier_2023.pdf" target="_blank" rel="noopener">Étude sur les modèles prédictifs</a>
+                                </span>
+                            </p>
+                            <p><strong>Votre équipe formule une seule demande et ChatSafetyAI choisit et combine les outils adaptés à la tâche.</strong> Il peut encadrer ou détourer les équipements et les sources d’énergie sur une photo de chantier, rechercher un texte réglementaire auprès des autorités compétentes et transformer l’enregistrement d’une réunion préparatoire en PDF ou en présentation reprenant votre mise en page. Dans la démo de 75 secondes sur le remplacement d’une chambre souterraine, il consulte les bonnes pratiques dans une base de l’entreprise, récupère le formulaire vierge d’analyse de la sécurité des tâches (AST) dans une autre, annote les photos et remplit le formulaire pour que l’équipe le vérifie.
+                                <span class="faq-sources">
+                                    <a href="https://youtu.be/lv8CBkMGQFY" target="_blank" rel="noopener">Voir la démo du remplacement de chambre</a>
+                                    <a href="updates/update-001.html" target="_blank" rel="noopener">Recherche de textes réglementaires</a>
+                                    <a href="updates/update-009.html" target="_blank" rel="noopener">Outils pour les photos et les documents</a>
+                                </span>
+                            </p>
+                            <p><strong>Votre organisation fournit les règles et les documents propres à ses activités.</strong> Connectez une bibliothèque SharePoint ou importez vos procédures, formulaires et rapports d’incident pour que les équipes puissent interroger la documentation tenue à jour par votre service de prévention. Vous pouvez aussi déployer ChatSafetyAI dans votre propre environnement Azure ou AWS. Il est possible de développer une partie de ces fonctionnalités autour d’un assistant généraliste. Avec ChatSafetyAI, les modèles de prédiction des blessures, les évaluations de risques, la recherche réglementaire et les outils de terrain fonctionnent déjà ensemble.
+                                <span class="faq-sources">
+                                    <a href="updates/update-008.html" target="_blank" rel="noopener">Intégration de SharePoint</a>
+                                    <a href="#chat" target="_blank" rel="noopener">Options de déploiement</a>
+                                </span>
+                            </p>
+                        </div>
                     </div>
-                    <div class="fr-text" lang="fr">
-                        <p><strong>ChatSafetyAI associe ces modèles à des méthodes de prévention et à des données d’accidents qu’un assistant généraliste n’intègre pas d’emblée.</strong> Demandez-lui d’évaluer la maîtrise des dangers à haute énergie (HECA) lors d’un levage. Il peut repérer la charge suspendue, demander ce qui empêche les travailleurs de se trouver sur sa trajectoire, puis calculer le score HECA en fonction des dangers pour lesquels une mesure de maîtrise directe est en place. Demandez-lui quelles blessures sont les plus probables pour cette tâche et il peut faire appel aux <strong>Super Modèles Prédictifs</strong> de SafetyAI pour estimer le type de blessure, sa gravité et la source d’énergie en cause. Ces travaux s’appuient sur environ 57 000 dossiers d’accidents de neuf entreprises de la construction, du transport et de la distribution d’électricité, et du secteur pétrolier et gazier.
-                            <span class="faq-sources">
-                                <a href="assets/docs/ChatSafetyAI_benchmarking_experiments_11_24_25.pdf" target="_blank" rel="noopener">Comparaison et exemples d’évaluations HECA</a> ·
-                                <a href="assets/docs/safer_together_tixier_2023.pdf" target="_blank" rel="noopener">Étude sur les modèles prédictifs</a>
-                            </span>
-                        </p>
-                        <p><strong>Votre équipe formule une seule demande et ChatSafetyAI choisit et combine les outils adaptés à la tâche.</strong> Il peut encadrer ou détourer les équipements et les sources d’énergie sur une photo de chantier, rechercher un texte réglementaire auprès des autorités compétentes et transformer l’enregistrement d’une réunion préparatoire en PDF ou en présentation reprenant votre mise en page. Dans la démo de 75 secondes sur le remplacement d’une chambre souterraine, il consulte les bonnes pratiques dans une base de l’entreprise, récupère le formulaire vierge d’analyse de la sécurité des tâches (AST) dans une autre, annote les photos et remplit le formulaire pour que l’équipe le vérifie.
-                            <span class="faq-sources">
-                                <a href="https://youtu.be/lv8CBkMGQFY" target="_blank" rel="noopener">Voir la démo du remplacement de chambre</a> ·
-                                <a href="updates/update-001.html" target="_blank" rel="noopener">Recherche de textes réglementaires</a> ·
-                                <a href="updates/update-009.html" target="_blank" rel="noopener">Outils pour les photos et les documents</a>
-                            </span>
-                        </p>
-                        <p><strong>Votre organisation fournit les règles et les documents propres à ses activités.</strong> Connectez une bibliothèque SharePoint ou importez vos procédures, formulaires et rapports d’incident pour que les équipes puissent interroger la documentation tenue à jour par votre service de prévention. Vous pouvez aussi déployer ChatSafetyAI dans votre propre environnement Azure ou AWS. Il est possible de développer une partie de ces fonctionnalités autour d’un assistant généraliste. Avec ChatSafetyAI, les modèles de prédiction des blessures, les évaluations de risques, la recherche réglementaire et les outils de terrain fonctionnent déjà ensemble.
-                            <span class="faq-sources">
-                                <a href="updates/update-008.html" target="_blank" rel="noopener">Intégration de SharePoint</a> ·
-                                <a href="#chat" target="_blank" rel="noopener">Options de déploiement</a>
-                            </span>
-                        </p>
-                    </div>
-                    <a class="faq-permalink" href="#faq-why-chatsafetyai">
-                        <span class="en-text">Link to this answer</span>
-                        <span class="fr-text" lang="fr">Lien vers cette réponse</span>
-                    </a>
-                </div>
-            </details>
+                </details>
 
-            <details id="faq-founders">
-                <summary>
-                    <span class="en-text" lang="en">How long have Antoine Tixier and Matt Hallowell worked together? Were they doing safety research before ChatGPT?</span>
-                    <span class="fr-text" lang="fr">Depuis quand Antoine Tixier et Matt Hallowell travaillent-ils ensemble ? Faisaient-ils déjà de la recherche en sécurité avant ChatGPT ?</span>
-                </summary>
-                <div class="faq-answer">
-                    <div class="en-text" lang="en">
-                        <p><strong>They started working together in January 2012</strong>, when Antoine Tixier began his master’s research with Matthew Hallowell at the University of Colorado Boulder. The question was how emotions affect the way people perceive risk on a construction site. Tixier’s first paper explored a related problem: could workers practice spotting hazards on a virtual jobsite built with a 3D game engine? It won <strong>Best Paper in the Construction Engineering and Management track</strong> at the 120th ASEE Annual Conference in Atlanta in 2013.
-                            <span class="faq-sources">
-                                <a href="https://tixierae.github.io/master_thesis_tixier.pdf" target="_blank" rel="noopener">Master’s thesis</a> ·
-                                <a href="https://www.researchgate.net/publication/260938621_Teaching_construction_hazard_recognition_through_high_fidelity_augmented_reality" target="_blank" rel="noopener">Hazard recognition paper</a> ·
-                                <a href="https://tixierae.github.io/my_CV_public_short.pdf" target="_blank" rel="noopener">Award listed on Tixier’s CV</a>
-                            </span>
-                        </p>
-                        <p>Hallowell, who directs the Construction Safety Research Alliance, went on to serve as Tixier’s primary PhD advisor. By 2016, they had co-authored peer-reviewed papers on extracting precursors from written injury reports and using machine learning to predict construction injury outcomes. They co-founded SafetyAI in April 2020, more than two years before ChatGPT launched.
-                            <span class="faq-sources">
-                                <a href="https://www.colorado.edu/lab/csra/dr-matthew-hallowell" target="_blank" rel="noopener">CU Boulder profile</a> ·
-                                <a href="https://doi.org/10.1016/j.autcon.2015.11.001" target="_blank" rel="noopener">Injury report analysis paper</a> ·
-                                <a href="https://doi.org/10.1016/j.autcon.2016.05.016" target="_blank" rel="noopener">Injury prediction paper</a> ·
-                                <a href="https://tixierae.github.io/#about" target="_blank" rel="noopener">Tixier’s academic bio</a>
-                            </span>
-                        </p>
+                <details id="faq-founders">
+                    <summary>
+                        <span class="en-text" lang="en">How long have Antoine Tixier and Matt Hallowell worked together? Were they doing safety research before ChatGPT?</span>
+                        <span class="fr-text" lang="fr">Depuis quand Antoine Tixier et Matt Hallowell travaillent-ils ensemble ? Faisaient-ils déjà de la recherche en sécurité avant ChatGPT ?</span>
+                        <span class="faq-toggle-icon" aria-hidden="true"></span>
+                    </summary>
+                    <div class="faq-answer">
+                        <div class="en-text" lang="en">
+                            <p><strong>They started working together in January 2012</strong>, when Antoine Tixier began his master’s research with Matthew Hallowell at the University of Colorado Boulder. The question was how emotions affect the way people perceive risk on a construction site. Tixier’s first paper explored a related problem: could workers practice spotting hazards on a virtual jobsite built with a 3D game engine? It won <strong>Best Paper in the Construction Engineering and Management track</strong> at the 120th ASEE Annual Conference in Atlanta in 2013.
+                                <span class="faq-sources">
+                                    <a href="https://tixierae.github.io/master_thesis_tixier.pdf" target="_blank" rel="noopener">Master’s thesis</a>
+                                    <a href="https://www.researchgate.net/publication/260938621_Teaching_construction_hazard_recognition_through_high_fidelity_augmented_reality" target="_blank" rel="noopener">Hazard recognition paper</a>
+                                    <a href="https://tixierae.github.io/my_CV_public_short.pdf" target="_blank" rel="noopener">Award listed on Tixier’s CV</a>
+                                </span>
+                            </p>
+                            <p>Hallowell, who directs the Construction Safety Research Alliance, went on to serve as Tixier’s primary PhD advisor. By 2016, they had co-authored peer-reviewed papers on extracting precursors from written injury reports and using machine learning to predict construction injury outcomes. They co-founded SafetyAI in April 2020, more than two years before ChatGPT launched.
+                                <span class="faq-sources">
+                                    <a href="https://www.colorado.edu/lab/csra/dr-matthew-hallowell" target="_blank" rel="noopener">CU Boulder profile</a>
+                                    <a href="https://doi.org/10.1016/j.autcon.2015.11.001" target="_blank" rel="noopener">Injury report analysis paper</a>
+                                    <a href="https://doi.org/10.1016/j.autcon.2016.05.016" target="_blank" rel="noopener">Injury prediction paper</a>
+                                    <a href="https://tixierae.github.io/#about" target="_blank" rel="noopener">Tixier’s academic bio</a>
+                                </span>
+                            </p>
+                        </div>
+                        <div class="fr-text" lang="fr">
+                            <p><strong>Leur collaboration a commencé en janvier 2012</strong>, quand Antoine Tixier a entrepris son mémoire de master sous la direction de Matthew Hallowell à l’Université du Colorado à Boulder. Il cherchait à comprendre comment les émotions influencent la perception des risques sur un chantier. Son premier article abordait une question voisine : les travailleurs pouvaient-ils s’entraîner à repérer les dangers sur un chantier virtuel créé avec un moteur de jeu 3D ? L’article a reçu le <strong>prix du meilleur article de la section Construction Engineering and Management</strong> lors du 120e congrès annuel de l’ASEE, à Atlanta, en 2013.
+                                <span class="faq-sources">
+                                    <a href="https://tixierae.github.io/master_thesis_tixier.pdf" target="_blank" rel="noopener">Mémoire de master</a>
+                                    <a href="https://www.researchgate.net/publication/260938621_Teaching_construction_hazard_recognition_through_high_fidelity_augmented_reality" target="_blank" rel="noopener">Article sur la reconnaissance des dangers</a>
+                                    <a href="https://tixierae.github.io/my_CV_public_short.pdf" target="_blank" rel="noopener">Prix mentionné dans le CV de Tixier</a>
+                                </span>
+                            </p>
+                            <p>Hallowell, qui dirige la Construction Safety Research Alliance, a ensuite été le directeur de thèse principal de Tixier. Dès 2016, ils avaient publié ensemble des articles évalués par les pairs sur l’extraction de signes précurseurs à partir de récits d’accidents et sur l’utilisation de l’apprentissage automatique pour prédire les caractéristiques des blessures dans la construction. Ils ont cofondé SafetyAI en avril 2020, plus de deux ans avant le lancement de ChatGPT.
+                                <span class="faq-sources">
+                                    <a href="https://www.colorado.edu/lab/csra/dr-matthew-hallowell" target="_blank" rel="noopener">Profil à l’Université du Colorado</a>
+                                    <a href="https://doi.org/10.1016/j.autcon.2015.11.001" target="_blank" rel="noopener">Analyse des rapports d’accident</a>
+                                    <a href="https://doi.org/10.1016/j.autcon.2016.05.016" target="_blank" rel="noopener">Prédiction des blessures</a>
+                                    <a href="https://tixierae.github.io/#about" target="_blank" rel="noopener">Parcours universitaire de Tixier</a>
+                                </span>
+                            </p>
+                        </div>
                     </div>
-                    <div class="fr-text" lang="fr">
-                        <p><strong>Leur collaboration a commencé en janvier 2012</strong>, quand Antoine Tixier a entrepris son mémoire de master sous la direction de Matthew Hallowell à l’Université du Colorado à Boulder. Il cherchait à comprendre comment les émotions influencent la perception des risques sur un chantier. Son premier article abordait une question voisine : les travailleurs pouvaient-ils s’entraîner à repérer les dangers sur un chantier virtuel créé avec un moteur de jeu 3D ? L’article a reçu le <strong>prix du meilleur article de la section Construction Engineering and Management</strong> lors du 120e congrès annuel de l’ASEE, à Atlanta, en 2013.
-                            <span class="faq-sources">
-                                <a href="https://tixierae.github.io/master_thesis_tixier.pdf" target="_blank" rel="noopener">Mémoire de master</a> ·
-                                <a href="https://www.researchgate.net/publication/260938621_Teaching_construction_hazard_recognition_through_high_fidelity_augmented_reality" target="_blank" rel="noopener">Article sur la reconnaissance des dangers</a> ·
-                                <a href="https://tixierae.github.io/my_CV_public_short.pdf" target="_blank" rel="noopener">Prix mentionné dans le CV de Tixier</a>
-                            </span>
-                        </p>
-                        <p>Hallowell, qui dirige la Construction Safety Research Alliance, a ensuite été le directeur de thèse principal de Tixier. Dès 2016, ils avaient publié ensemble des articles évalués par les pairs sur l’extraction de signes précurseurs à partir de récits d’accidents et sur l’utilisation de l’apprentissage automatique pour prédire les caractéristiques des blessures dans la construction. Ils ont cofondé SafetyAI en avril 2020, plus de deux ans avant le lancement de ChatGPT.
-                            <span class="faq-sources">
-                                <a href="https://www.colorado.edu/lab/csra/dr-matthew-hallowell" target="_blank" rel="noopener">Profil à l’Université du Colorado</a> ·
-                                <a href="https://doi.org/10.1016/j.autcon.2015.11.001" target="_blank" rel="noopener">Analyse des rapports d’accident</a> ·
-                                <a href="https://doi.org/10.1016/j.autcon.2016.05.016" target="_blank" rel="noopener">Prédiction des blessures</a> ·
-                                <a href="https://tixierae.github.io/#about" target="_blank" rel="noopener">Parcours universitaire de Tixier</a>
-                            </span>
-                        </p>
-                    </div>
-                    <a class="faq-permalink" href="#faq-founders">
-                        <span class="en-text">Link to this answer</span>
-                        <span class="fr-text" lang="fr">Lien vers cette réponse</span>
-                    </a>
-                </div>
-            </details>
+                </details>
 
-            <details id="faq-missed-hazards">
-                <summary>
-                    <span class="en-text" lang="en">What if ChatSafetyAI misses a hazard or recommends the wrong control?</span>
-                    <span class="fr-text" lang="fr">Que se passe-t-il si ChatSafetyAI ne repère pas un danger ou recommande une mesure de prévention inadaptée ?</span>
-                </summary>
-                <div class="faq-answer">
-                    <div class="en-text" lang="en">
-                        <p>It can. A photo may show an electrical cabinet clearly enough to label it, yet tell you nothing about whether the equipment has been de-energized or whether anyone has verified isolation. ChatSafetyAI can ask for missing information. Only the people doing the work can verify conditions on site.
-                            <span class="faq-sources">
-                                <a href="assets/docs/ChatSafetyAI_benchmarking_experiments_11_24_25.pdf#page=63" target="_blank" rel="noopener">Photo assessment example in SafetyAI’s benchmark</a>
-                            </span>
-                        </p>
-                        <p>Have the crew identify the hazards first, then compare its assessment with ChatSafetyAI’s draft. Before work starts, the person responsible for the job should resolve discrepancies, verify the controls, and approve the JHA under your normal process. SafetyAI’s terms require users to verify outputs before acting on them.
-                            <span class="faq-sources">
-                                <a href="https://github.com/safetyAI/ChatSafetyAI/blob/main/README.md#6-content" target="_blank" rel="noopener">Accuracy and user responsibilities</a>
-                            </span>
-                        </p>
+                <details id="faq-missed-hazards">
+                    <summary>
+                        <span class="en-text" lang="en">What if ChatSafetyAI misses a hazard or recommends the wrong control?</span>
+                        <span class="fr-text" lang="fr">Que se passe-t-il si ChatSafetyAI ne repère pas un danger ou recommande une mesure de prévention inadaptée ?</span>
+                        <span class="faq-toggle-icon" aria-hidden="true"></span>
+                    </summary>
+                    <div class="faq-answer">
+                        <div class="en-text" lang="en">
+                            <p>It can. A photo may show an electrical cabinet clearly enough to label it, yet tell you nothing about whether the equipment has been de-energized or whether anyone has verified isolation. ChatSafetyAI can ask for missing information. Only the people doing the work can verify conditions on site.
+                                <span class="faq-sources">
+                                    <a href="assets/docs/ChatSafetyAI_benchmarking_experiments_11_24_25.pdf#page=63" target="_blank" rel="noopener">Photo assessment example in SafetyAI’s benchmark</a>
+                                </span>
+                            </p>
+                            <p>Have the crew identify the hazards first, then compare its assessment with ChatSafetyAI’s draft. Before work starts, the person responsible for the job should resolve discrepancies, verify the controls, and approve the JHA under your normal process. SafetyAI’s terms require users to verify outputs before acting on them.
+                                <span class="faq-sources">
+                                    <a href="https://github.com/safetyAI/ChatSafetyAI/blob/main/README.md#6-content" target="_blank" rel="noopener">Accuracy and user responsibilities</a>
+                                </span>
+                            </p>
+                        </div>
+                        <div class="fr-text" lang="fr">
+                            <p>Cela peut arriver. Une photo peut montrer une armoire électrique assez nettement pour l’identifier sans indiquer si l’installation a été mise hors tension ni si quelqu’un a vérifié la consignation. ChatSafetyAI peut demander les informations manquantes. Seules les personnes sur place peuvent vérifier les conditions réelles.
+                                <span class="faq-sources">
+                                    <a href="assets/docs/ChatSafetyAI_benchmarking_experiments_11_24_25.pdf#page=63" target="_blank" rel="noopener">Exemple d’évaluation d’une photo dans le comparatif de SafetyAI</a>
+                                </span>
+                            </p>
+                            <p>Demandez d’abord à l’équipe de repérer les dangers, puis de comparer son analyse avec celle de ChatSafetyAI. Avant le début des travaux, la personne responsable doit éclaircir les divergences, vérifier les mesures de prévention et valider l’AST selon votre procédure habituelle. Les conditions d’utilisation de SafetyAI demandent aux utilisateurs de vérifier les résultats avant d’agir.
+                                <span class="faq-sources">
+                                    <a href="https://github.com/safetyAI/ChatSafetyAI/blob/main/README.md#6-content" target="_blank" rel="noopener">Exactitude des réponses et responsabilités des utilisateurs</a>
+                                </span>
+                            </p>
+                        </div>
                     </div>
-                    <div class="fr-text" lang="fr">
-                        <p>Cela peut arriver. Une photo peut montrer une armoire électrique assez nettement pour l’identifier sans indiquer si l’installation a été mise hors tension ni si quelqu’un a vérifié la consignation. ChatSafetyAI peut demander les informations manquantes. Seules les personnes sur place peuvent vérifier les conditions réelles.
-                            <span class="faq-sources">
-                                <a href="assets/docs/ChatSafetyAI_benchmarking_experiments_11_24_25.pdf#page=63" target="_blank" rel="noopener">Exemple d’évaluation d’une photo dans le comparatif de SafetyAI</a>
-                            </span>
-                        </p>
-                        <p>Demandez d’abord à l’équipe de repérer les dangers, puis de comparer son analyse avec celle de ChatSafetyAI. Avant le début des travaux, la personne responsable doit éclaircir les divergences, vérifier les mesures de prévention et valider l’AST selon votre procédure habituelle. Les conditions d’utilisation de SafetyAI demandent aux utilisateurs de vérifier les résultats avant d’agir.
-                            <span class="faq-sources">
-                                <a href="https://github.com/safetyAI/ChatSafetyAI/blob/main/README.md#6-content" target="_blank" rel="noopener">Exactitude des réponses et responsabilités des utilisateurs</a>
-                            </span>
-                        </p>
-                    </div>
-                    <a class="faq-permalink" href="#faq-missed-hazards">
-                        <span class="en-text">Link to this answer</span>
-                        <span class="fr-text" lang="fr">Lien vers cette réponse</span>
-                    </a>
-                </div>
-            </details>
+                </details>
 
-            <details id="faq-data-privacy">
-                <summary>
-                    <span class="en-text" lang="en">Who can see our incident reports, photos, and chats? Are they used to train AI?</span>
-                    <span class="fr-text" lang="fr">Qui peut voir nos rapports d’incident, nos photos et nos conversations ? Servent-ils à entraîner des modèles d’IA ?</span>
-                </summary>
-                <div class="faq-answer">
-                    <div class="en-text" lang="en">
-                        <p><strong>SafetyAI never uses your ChatSafetyAI conversations to train models.</strong> Our model providers also exclude content sent through their commercial APIs from training. SafetyAI’s terms say providers may temporarily retain that content for moderation for up to 30 days, subject to provider policy. On the hosted service, user content is stored in Microsoft Azure. SafetyAI may review conversations internally to improve the service, and you can opt out by emailing <a href="mailto:antoine.tixier@safetyai.io">antoine.tixier@safetyai.io</a>.
-                            <span class="faq-sources">
-                                <a href="https://github.com/safetyAI/ChatSafetyAI/blob/main/README.md#8-privacy--technical-specifications" target="_blank" rel="noopener">Privacy and technical terms</a>
-                            </span>
-                        </p>
-                        <p>Organizations can also deploy ChatSafetyAI in their own Azure or AWS environment. The incident datasets used to train SafetyAI’s community injury-prediction models come from a separate initiative in which participating organizations contribute historical records.
-                            <span class="faq-sources">
-                                <a href="#chat" target="_blank" rel="noopener">Deployment options</a> ·
-                                <a href="#council" target="_blank" rel="noopener">How the SafetyAI Council uses contributed data</a>
-                            </span>
-                        </p>
+                <details id="faq-data-privacy">
+                    <summary>
+                        <span class="en-text" lang="en">Who can see our incident reports, photos, and chats? Are they used to train AI?</span>
+                        <span class="fr-text" lang="fr">Qui peut voir nos rapports d’incident, nos photos et nos conversations ? Servent-ils à entraîner des modèles d’IA ?</span>
+                        <span class="faq-toggle-icon" aria-hidden="true"></span>
+                    </summary>
+                    <div class="faq-answer">
+                        <div class="en-text" lang="en">
+                            <p><strong>SafetyAI never uses your ChatSafetyAI conversations to train models.</strong> Our model providers also exclude content sent through their commercial APIs from training. SafetyAI’s terms say providers may temporarily retain that content for moderation for up to 30 days, subject to provider policy. On the hosted service, user content is stored in Microsoft Azure. SafetyAI may review conversations internally to improve the service, and you can opt out by emailing <a href="mailto:antoine.tixier@safetyai.io">antoine.tixier@safetyai.io</a>.
+                                <span class="faq-sources">
+                                    <a href="https://github.com/safetyAI/ChatSafetyAI/blob/main/README.md#8-privacy--technical-specifications" target="_blank" rel="noopener">Privacy and technical terms</a>
+                                </span>
+                            </p>
+                            <p>Organizations can also deploy ChatSafetyAI in their own Azure or AWS environment. The incident datasets used to train SafetyAI’s community injury-prediction models come from a separate initiative in which participating organizations contribute historical records.
+                                <span class="faq-sources">
+                                    <a href="#chat" target="_blank" rel="noopener">Deployment options</a>
+                                    <a href="#council" target="_blank" rel="noopener">How the SafetyAI Council uses contributed data</a>
+                                </span>
+                            </p>
+                        </div>
+                        <div class="fr-text" lang="fr">
+                            <p><strong>SafetyAI n’utilise jamais vos conversations dans ChatSafetyAI pour entraîner des modèles.</strong> Nos fournisseurs de modèles excluent également de l’entraînement les contenus transmis par leurs API commerciales. Selon les conditions de SafetyAI, ils peuvent conserver ce contenu jusqu’à 30 jours à des fins de modération, sous réserve de leur politique de conservation. Sur le service hébergé, le contenu des utilisateurs est stocké dans Microsoft Azure. SafetyAI peut examiner des conversations en interne pour améliorer le service. Vous pouvez vous y opposer en écrivant à <a href="mailto:antoine.tixier@safetyai.io">antoine.tixier@safetyai.io</a>.
+                                <span class="faq-sources">
+                                    <a href="https://github.com/safetyAI/ChatSafetyAI/blob/main/README.md#8-privacy--technical-specifications" target="_blank" rel="noopener">Confidentialité et spécifications techniques</a>
+                                </span>
+                            </p>
+                            <p>Les organisations peuvent aussi déployer ChatSafetyAI dans leur propre environnement Azure ou AWS. Les données d’accidents qui servent à entraîner les modèles communautaires de prédiction des blessures proviennent d’une initiative distincte, à laquelle les organisations participantes contribuent en fournissant leurs historiques d’accidents.
+                                <span class="faq-sources">
+                                    <a href="#chat" target="_blank" rel="noopener">Options de déploiement</a>
+                                    <a href="#council" target="_blank" rel="noopener">Utilisation des données par le Conseil SafetyAI</a>
+                                </span>
+                            </p>
+                        </div>
                     </div>
-                    <div class="fr-text" lang="fr">
-                        <p><strong>SafetyAI n’utilise jamais vos conversations dans ChatSafetyAI pour entraîner des modèles.</strong> Nos fournisseurs de modèles excluent également de l’entraînement les contenus transmis par leurs API commerciales. Selon les conditions de SafetyAI, ils peuvent conserver ce contenu jusqu’à 30 jours à des fins de modération, sous réserve de leur politique de conservation. Sur le service hébergé, le contenu des utilisateurs est stocké dans Microsoft Azure. SafetyAI peut examiner des conversations en interne pour améliorer le service. Vous pouvez vous y opposer en écrivant à <a href="mailto:antoine.tixier@safetyai.io">antoine.tixier@safetyai.io</a>.
-                            <span class="faq-sources">
-                                <a href="https://github.com/safetyAI/ChatSafetyAI/blob/main/README.md#8-privacy--technical-specifications" target="_blank" rel="noopener">Confidentialité et spécifications techniques</a>
-                            </span>
-                        </p>
-                        <p>Les organisations peuvent aussi déployer ChatSafetyAI dans leur propre environnement Azure ou AWS. Les données d’accidents qui servent à entraîner les modèles communautaires de prédiction des blessures proviennent d’une initiative distincte, à laquelle les organisations participantes contribuent en fournissant leurs historiques d’accidents.
-                            <span class="faq-sources">
-                                <a href="#chat" target="_blank" rel="noopener">Options de déploiement</a> ·
-                                <a href="#council" target="_blank" rel="noopener">Utilisation des données par le Conseil SafetyAI</a>
-                            </span>
-                        </p>
-                    </div>
-                    <a class="faq-permalink" href="#faq-data-privacy">
-                        <span class="en-text">Link to this answer</span>
-                        <span class="fr-text" lang="fr">Lien vers cette réponse</span>
-                    </a>
-                </div>
-            </details>
+                </details>
 
-            <details id="faq-procedures-and-forms">
-                <summary>
-                    <span class="en-text" lang="en">Can ChatSafetyAI use our actual procedures and blank forms? Who keeps them up to date?</span>
-                    <span class="fr-text" lang="fr">ChatSafetyAI peut-il utiliser nos propres procédures et formulaires vierges ? Qui les tient à jour ?</span>
-                </summary>
-                <div class="faq-answer">
-                    <div class="en-text" lang="en">
-                        <p>Yes. Connect the relevant SharePoint folders and they appear in ChatSafetyAI as read-only, company-wide databases. Your safety team keeps editing procedures and replacing forms in SharePoint, without maintaining a second copy in ChatSafetyAI. If you upload files directly to a custom database instead, whoever manages that database replaces them when they change.
-                            <span class="faq-sources">
-                                <a href="updates/update-008.html" target="_blank" rel="noopener">How SharePoint integration works</a>
-                            </span>
-                        </p>
-                        <p>For example, you can keep a vault-entry procedure in one library and the company’s blank JHA in another. A supervisor can ask ChatSafetyAI to consult the procedure and fill out that particular form. A useful test is to give it a form your crews already know and check whether it uses the right revision, preserves the layout, and leaves room for the crew to resolve missing information.
-                            <span class="faq-sources">
-                                <a href="updates/update-009.html" target="_blank" rel="noopener">See the form-filling workflow</a>
-                            </span>
-                        </p>
+                <details id="faq-procedures-and-forms">
+                    <summary>
+                        <span class="en-text" lang="en">Can ChatSafetyAI use our actual procedures and blank forms? Who keeps them up to date?</span>
+                        <span class="fr-text" lang="fr">ChatSafetyAI peut-il utiliser nos propres procédures et formulaires vierges ? Qui les tient à jour ?</span>
+                        <span class="faq-toggle-icon" aria-hidden="true"></span>
+                    </summary>
+                    <div class="faq-answer">
+                        <div class="en-text" lang="en">
+                            <p>Yes. Connect the relevant SharePoint folders and they appear in ChatSafetyAI as read-only, company-wide databases. Your safety team keeps editing procedures and replacing forms in SharePoint, without maintaining a second copy in ChatSafetyAI. If you upload files directly to a custom database instead, whoever manages that database replaces them when they change.
+                                <span class="faq-sources">
+                                    <a href="updates/update-008.html" target="_blank" rel="noopener">How SharePoint integration works</a>
+                                </span>
+                            </p>
+                            <p>For example, you can keep a vault-entry procedure in one library and the company’s blank JHA in another. A supervisor can ask ChatSafetyAI to consult the procedure and fill out that particular form. A useful test is to give it a form your crews already know and check whether it uses the right revision, preserves the layout, and leaves room for the crew to resolve missing information.
+                                <span class="faq-sources">
+                                    <a href="updates/update-009.html" target="_blank" rel="noopener">See the form-filling workflow</a>
+                                </span>
+                            </p>
+                        </div>
+                        <div class="fr-text" lang="fr">
+                            <p>Oui. Une fois connectés, vos dossiers SharePoint apparaissent dans ChatSafetyAI sous forme de bases documentaires en lecture seule pour toute l’entreprise. Votre service de prévention continue de modifier les procédures et de remplacer les formulaires dans SharePoint, sans avoir à tenir à jour une seconde copie dans ChatSafetyAI. Si vous importez directement les fichiers dans une base personnalisée, la personne qui gère cette base doit remplacer les documents qui changent.
+                                <span class="faq-sources">
+                                    <a href="updates/update-008.html" target="_blank" rel="noopener">Fonctionnement de l’intégration SharePoint</a>
+                                </span>
+                            </p>
+                            <p>Par exemple, vous pouvez conserver une procédure d’accès à une chambre souterraine dans une bibliothèque et le formulaire d’AST vierge dans une autre. Le responsable de chantier peut demander à ChatSafetyAI de consulter la procédure et de remplir ce formulaire précis. Faites l’essai avec un formulaire familier de vos équipes : vérifiez la version utilisée, la mise en page et les champs qu’il reste à compléter sur le terrain.
+                                <span class="faq-sources">
+                                    <a href="updates/update-009.html" target="_blank" rel="noopener">Voir comment le formulaire est rempli</a>
+                                </span>
+                            </p>
+                        </div>
                     </div>
-                    <div class="fr-text" lang="fr">
-                        <p>Oui. Une fois connectés, vos dossiers SharePoint apparaissent dans ChatSafetyAI sous forme de bases documentaires en lecture seule pour toute l’entreprise. Votre service de prévention continue de modifier les procédures et de remplacer les formulaires dans SharePoint, sans avoir à tenir à jour une seconde copie dans ChatSafetyAI. Si vous importez directement les fichiers dans une base personnalisée, la personne qui gère cette base doit remplacer les documents qui changent.
-                            <span class="faq-sources">
-                                <a href="updates/update-008.html" target="_blank" rel="noopener">Fonctionnement de l’intégration SharePoint</a>
-                            </span>
-                        </p>
-                        <p>Par exemple, vous pouvez conserver une procédure d’accès à une chambre souterraine dans une bibliothèque et le formulaire d’AST vierge dans une autre. Le responsable de chantier peut demander à ChatSafetyAI de consulter la procédure et de remplir ce formulaire précis. Faites l’essai avec un formulaire familier de vos équipes : vérifiez la version utilisée, la mise en page et les champs qu’il reste à compléter sur le terrain.
-                            <span class="faq-sources">
-                                <a href="updates/update-009.html" target="_blank" rel="noopener">Voir comment le formulaire est rempli</a>
-                            </span>
-                        </p>
-                    </div>
-                    <a class="faq-permalink" href="#faq-procedures-and-forms">
-                        <span class="en-text">Link to this answer</span>
-                        <span class="fr-text" lang="fr">Lien vers cette réponse</span>
-                    </a>
-                </div>
-            </details>
+                </details>
 
-            <details id="faq-pricing-and-pilot">
-                <summary>
-                    <span class="en-text" lang="en">What does ChatSafetyAI cost, and how can we tell whether it’s worth paying for?</span>
-                    <span class="fr-text" lang="fr">Combien coûte ChatSafetyAI et comment savoir si l’investissement en vaut la peine ?</span>
-                </summary>
-                <div class="faq-answer">
-                    <div class="en-text" lang="en">
-                        <p>Annual organization plans range from <strong>$6,000 to $32,000</strong>. Large organizations can run a <strong>three-month pilot for $6,000</strong>, hosted by SafetyAI or deployed in-house. The pricing page lists the usage allowance and features for each tier.
-                            <span class="faq-sources">
-                                <a href="#pricing" target="_blank" rel="noopener">Plans and pilot terms</a>
-                            </span>
-                        </p>
-                        <p>To judge the value, pick a job your supervisors do every week. Give them the same brief, photos, and blank form using their current process and then ChatSafetyAI. Measure <strong>time to an approved JHA</strong>, including review and corrections. Ask the reviewer which hazards or controls each draft missed. That gives you two numbers worth taking to a purchasing decision: how much time the crew saved and how much correction the draft needed.
-                            <span class="faq-sources">
-                                <a href="#demo-request" target="_blank" rel="noopener">Request demo access</a>
-                            </span>
-                        </p>
+                <details id="faq-pricing-and-pilot">
+                    <summary>
+                        <span class="en-text" lang="en">What does ChatSafetyAI cost, and how can we tell whether it’s worth paying for?</span>
+                        <span class="fr-text" lang="fr">Combien coûte ChatSafetyAI et comment savoir si l’investissement en vaut la peine ?</span>
+                        <span class="faq-toggle-icon" aria-hidden="true"></span>
+                    </summary>
+                    <div class="faq-answer">
+                        <div class="en-text" lang="en">
+                            <p>Annual organization plans range from <strong>$6,000 to $32,000</strong>. Large organizations can run a <strong>three-month pilot for $6,000</strong>, hosted by SafetyAI or deployed in-house. The pricing page lists the usage allowance and features for each tier.
+                                <span class="faq-sources">
+                                    <a href="#pricing" target="_blank" rel="noopener">Plans and pilot terms</a>
+                                </span>
+                            </p>
+                            <p>To judge the value, pick a job your supervisors do every week. Give them the same brief, photos, and blank form using their current process and then ChatSafetyAI. Measure <strong>time to an approved JHA</strong>, including review and corrections. Ask the reviewer which hazards or controls each draft missed. That gives you two numbers worth taking to a purchasing decision: how much time the crew saved and how much correction the draft needed.
+                                <span class="faq-sources">
+                                    <a href="#demo-request" target="_blank" rel="noopener">Request demo access</a>
+                                </span>
+                            </p>
+                        </div>
+                        <div class="fr-text" lang="fr">
+                            <p>Les abonnements annuels pour les organisations vont de <strong>6 000 à 32 000 dollars</strong>. Les grandes entreprises peuvent mener un <strong>projet pilote de trois mois pour 6 000 dollars</strong>, hébergé par SafetyAI ou déployé en interne. La grille tarifaire détaille le volume d’utilisation et les fonctionnalités de chaque formule.
+                                <span class="faq-sources">
+                                    <a href="#pricing" target="_blank" rel="noopener">Tarifs et conditions du projet pilote</a>
+                                </span>
+                            </p>
+                            <p>Pour évaluer l’intérêt de l’outil, choisissez une tâche que vos responsables de chantier effectuent chaque semaine. Avec les mêmes consignes, photos et formulaire vierge, faites-leur essayer la méthode habituelle puis ChatSafetyAI. Mesurez le <strong>temps nécessaire pour obtenir une AST validée</strong>, relecture et corrections comprises. Demandez à la personne qui la valide de relever les dangers ou les mesures de prévention oubliés dans chaque version. Vous pourrez alors comparer le temps gagné et le travail de correction nécessaire.
+                                <span class="faq-sources">
+                                    <a href="#demo-request" target="_blank" rel="noopener">Demander un accès à la démo</a>
+                                </span>
+                            </p>
+                        </div>
                     </div>
-                    <div class="fr-text" lang="fr">
-                        <p>Les abonnements annuels pour les organisations vont de <strong>6 000 à 32 000 dollars</strong>. Les grandes entreprises peuvent mener un <strong>projet pilote de trois mois pour 6 000 dollars</strong>, hébergé par SafetyAI ou déployé en interne. La grille tarifaire détaille le volume d’utilisation et les fonctionnalités de chaque formule.
-                            <span class="faq-sources">
-                                <a href="#pricing" target="_blank" rel="noopener">Tarifs et conditions du projet pilote</a>
-                            </span>
-                        </p>
-                        <p>Pour évaluer l’intérêt de l’outil, choisissez une tâche que vos responsables de chantier effectuent chaque semaine. Avec les mêmes consignes, photos et formulaire vierge, faites-leur essayer la méthode habituelle puis ChatSafetyAI. Mesurez le <strong>temps nécessaire pour obtenir une AST validée</strong>, relecture et corrections comprises. Demandez à la personne qui la valide de relever les dangers ou les mesures de prévention oubliés dans chaque version. Vous pourrez alors comparer le temps gagné et le travail de correction nécessaire.
-                            <span class="faq-sources">
-                                <a href="#demo-request" target="_blank" rel="noopener">Demander un accès à la démo</a>
-                            </span>
-                        </p>
-                    </div>
-                    <a class="faq-permalink" href="#faq-pricing-and-pilot">
-                        <span class="en-text">Link to this answer</span>
-                        <span class="fr-text" lang="fr">Lien vers cette réponse</span>
-                    </a>
-                </div>
-            </details>
+                </details>
+            </div>
         </div>
     </section>
 
