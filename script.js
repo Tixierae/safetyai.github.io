@@ -56,8 +56,14 @@ document.addEventListener('DOMContentLoaded', () => {
         localStorage.setItem('lang', lang); 
     }
 
-    // Reveal the answer when someone follows or revisits its permalink.
-    function openFaqAnswer(hash) {
+    // Show a collapsed overview unless the link points to a specific answer.
+    function showFaqTarget(hash) {
+        if (!hash || hash === '#faq') {
+            document.querySelectorAll('#faq details[open]').forEach(answer => {
+                answer.open = false;
+            });
+            return;
+        }
         const target = document.getElementById(hash.slice(1));
         if (target && target.matches('#faq details')) {
             target.open = true;
@@ -65,11 +71,11 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     if (document.getElementById('faq')) {
-        openFaqAnswer(window.location.hash);
-        window.addEventListener('hashchange', () => openFaqAnswer(window.location.hash));
-        // A link to the current hash can be followed again after the answer was closed.
-        document.querySelectorAll('a[href^="#faq-"]').forEach(link => {
-            link.addEventListener('click', () => openFaqAnswer(link.hash));
+        showFaqTarget(window.location.hash);
+        window.addEventListener('hashchange', () => showFaqTarget(window.location.hash));
+        // Following the same link twice does not trigger a second hashchange.
+        document.querySelectorAll('a[href="#faq"], a[href^="#faq-"]').forEach(link => {
+            link.addEventListener('click', () => showFaqTarget(link.hash));
         });
     }
 
